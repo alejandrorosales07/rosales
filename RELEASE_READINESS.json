@@ -15,11 +15,6 @@
       "status": "unresolved"
     },
     {
-      "item": "Hosted Windows/Ubuntu CI",
-      "procedure": ".github/workflows/validation.yml",
-      "status": "not_executed_here"
-    },
-    {
       "item": "GRACE research desktop integration scope",
       "procedure": "THIRD_PARTY_REVIEW.md",
       "status": "clarification_pending"
@@ -39,5 +34,14 @@
   "public_deployment_performed": false,
   "authors_contacted": false,
   "product_name": "Rosales",
-  "messages_sent": false
+  "messages_sent": false,
+  "completed": [
+    {
+      "item": "Hosted Windows/Ubuntu CI and native Linux Slicer",
+      "status": "passed",
+      "checked_commit": "cb3764a6c5208fa72415dc9b33939ca3d4ce9f22",
+      "evidence": "records/repository_setup_20261109/hosted_ci_success.json",
+      "run_url": "https://github.com/alejandrorosales07/rosales/actions/runs/42718274831"
+    }
+  ]
 }

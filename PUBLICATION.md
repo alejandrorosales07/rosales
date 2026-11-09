@@ -5,7 +5,7 @@ This is a research release candidate. The user has reported successful processin
 | Open item | Evidence needed |
 |---|---|
 | Windows + WSL acceptance | Retain the reported processing/3D/reopening results and complete the remaining USER_ACCEPTANCE.md evidence for this matching candidate, including stop/resume, participant switching and native locking. Record software/hardware versions and findings. |
-| Hosted CI | Run the included Windows/Ubuntu workflow from the chosen source repository. Record actual commit/job URLs; a workflow definition is not a successful run. |
+| Hosted CI — completed | All four jobs passed for commit cb3764a6c5208fa72415dc9b33939ca3d4ce9f22. See HOSTED_VALIDATION.md and the dated hosted_ci_success.json receipt. This does not close the remaining acceptance or rights items. |
 | ForkNet+ rights | Written terms for research use, conversion and public downloader/adapter integration. |
 | GRACE integration scope | Clarify local noncommercial research desktop use against the weight license's production prohibition. No weight redistribution. |
 | LST/adapter terms | Confirm the exact model/atlas terms and resolve brainles-hd-bet's AGPL metadata / Apache license inconsistency. |

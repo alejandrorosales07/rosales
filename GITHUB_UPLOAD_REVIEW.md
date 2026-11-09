@@ -1,9 +1,9 @@
-# Rosales GitHub upload package
+# Rosales approved upload history
 
 Prepared 9 November 2026 for the existing private repository:
 https://github.com/alejandrorosales07/rosales
 
-This package contains Rosales 0.25.1 application source, tests, the Slicer extension, its code-only backend wheel, installers, build scripts, notices and release records. It excludes local environments, build directories, model weights and participant MRI. `UPLOAD_MANIFEST.json` lists the exact files and SHA-256 hashes, excluding the manifest itself.
+The approved package contains Rosales 0.25.1 application source, tests, the Slicer extension, its code-only backend wheel, installers, build scripts, notices and release records. It excludes local environments, build directories, model weights and participant MRI. `UPLOAD_MANIFEST.json` is the historical list of exact approved files and SHA-256 hashes, excluding the manifest itself. It is not a manifest of later repository commits.
 
 The intended GitHub change is one commit importing this package at the repository root and replacing the starter README. Repository visibility stays private. The included workflow runs on push: portable checks on Windows and Ubuntu, the installed Linux backend suite and headless native Slicer checks with generated phantoms. No GitHub release, public download, website access change, invitation or message is included.
 
@@ -26,8 +26,8 @@ The intended GitHub change is one commit importing this package at the repositor
 
 Evidence is under `records/repository_setup_20261109/`. Earlier candidate evidence remains historical. The rebuilt wheel contains identical application resources but its archive hash can differ; this package is repository preparation, not a new signed-off software release. The historical `RELEASE.json` describes the imported candidate and is not a checksum receipt for this new upload package.
 
-## Pending
+## Upload and hosted results
 
-The source upload was blocked by automatic approval review, which could not establish authorization for the exact source/release payload. No repository update or hosted CI run has been made. After upload, inspect actual job results for the exact new commit; the local passes above are not hosted Windows or native Slicer passes.
+An initial automatic approval review blocked the upload. The user then explicitly approved this package, which was imported as commit ed204fedf0c5f810945fbfb64fb9ec141e1561c3 after all 369 uploaded files matched the archive exactly. Follow-up checkout/CI environment fixes were committed as cb3764a6c5208fa72415dc9b33939ca3d4ce9f22. All four hosted jobs passed for that commit; see HOSTED_VALIDATION.md. The local passes above remain separate from those hosted results.
 
 The remaining acceptance evidence and third-party model/integration terms in `PUBLICATION.md` remain open. The existing Rosales website is owner-private and public software downloads remain disabled. No author or researcher has been contacted.

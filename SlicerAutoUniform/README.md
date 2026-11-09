@@ -1,5 +1,7 @@
 # Rosales 0.25.1 · release candidate
 
+The private source repository is initialized and its Windows/Ubuntu portable, installed backend and native Linux Slicer jobs have passed. See the [hosted validation record](https://github.com/alejandrorosales07/rosales/blob/main/HOSTED_VALIDATION.md) for the exact checked commit, counts and limits. Public downloads remain disabled pending the remaining release items.
+
 Rosales brings MRI processing, verified results and anatomical review into one 3D Slicer workspace. This build is prepared for user acceptance testing. Publication is not yet signed off; see PUBLICATION.md.
 
 Start with **QUICK_START.md**. On Windows, extract Rosales_Desktop_0251.zip completely, open its Rosales_Desktop folder and run **Launch_Rosales.cmd**. Setup now asks for your goal and provides one preparation button. Existing processing environments and model caches can be reused.

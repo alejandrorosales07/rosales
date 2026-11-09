@@ -1845,5 +1845,10 @@
       "size_bytes": 4356,
       "sha256": "09e988c6a9af55f945f36710fad4aa44ee509fbeb61a12b6f290d5d490cb73d5"
     }
-  ]
+  ],
+  "receipt_for_archive": "Rosales_GitHub_Ready_0251.zip",
+  "archive_sha256": "21620aae4fe043a4186b2745210e29f7ecce68ad20e40c723ae723998d94296a",
+  "repository_import_commit": "ed204fedf0c5f810945fbfb64fb9ec141e1561c3",
+  "current_checkout_manifest": false,
+  "scope_note": "Historical exact approved upload receipt. Later commits can change the checkout; this is not its current manifest."
 }

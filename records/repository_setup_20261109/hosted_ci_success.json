@@ -1,0 +1,121 @@
+{
+  "software_version": "0.25.1",
+  "checked_commit": "cb3764a6c5208fa72415dc9b33939ca3d4ce9f22",
+  "run_url": "https://github.com/alejandrorosales07/rosales/actions/runs/42718274831",
+  "workflow_conclusion": "success",
+  "jobs": {
+    "portable-lock-and-protocol (ubuntu-latest)": "success",
+    "portable-lock-and-protocol (windows-latest)": "success",
+    "backend": "success",
+    "native-slicer": "success"
+  },
+  "artifact_summaries": [
+    {
+      "artifact": "portable-test-evidence-ubuntu-latest",
+      "archive_sha256": "08065953caf412e2e75fbdd55ef31daa28e5a8e03d400acffb16b4aac21c257a",
+      "junit": {
+        "tests": "30",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "2.958"
+      }
+    },
+    {
+      "artifact": "backend-test-evidence",
+      "archive_sha256": "11c5668ac43359159438f8beeffef267c4496f57357911229bd9af8b51adf12a",
+      "installed_backend": {
+        "software_version": "0.25.1",
+        "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
+        "pytest": "9.0.2",
+        "exit_code": 0,
+        "tests": {
+          "passed": 592,
+          "failed": 0,
+          "skipped": 3,
+          "error": 0,
+          "warnings": 3
+        },
+        "source_resources_match_installed": true,
+        "all_loaded_workbench_modules_from_installed_wheel": true,
+        "resource_count": 102
+      },
+      "junit": {
+        "tests": "595",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "3",
+        "time": "21.546"
+      }
+    },
+    {
+      "artifact": "portable-test-evidence-windows-latest",
+      "archive_sha256": "99fccd689d7822e8e1f2a4f229651a16f6fa41c7f916c95c3bf42cbb2a29e46b",
+      "junit": {
+        "tests": "30",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "3.815"
+      }
+    }
+  ],
+  "native_summary": {
+    "artifact": "slicer-native-evidence",
+    "archive_sha256": "94d45eac40f96509a18c1e9b44b0ee5ae10ccb271ac02c4251e8dc5cd3473d50",
+    "software_version": "0.25.1",
+    "jobs": {
+      "slicer_synthetic": {
+        "status": "passed",
+        "exit_code": 0,
+        "Slicer_version": "5.12.4",
+        "seconds": 15.809371876,
+        "desktop_payload_sha256": "8de1c4060c9e4fd68ec5493a101f393d362c40ab2f667a7cced628d96f9ed755"
+      },
+      "lifecycle_synthetic": {
+        "status": "passed",
+        "exit_code": 0,
+        "Slicer_version": "5.12.4",
+        "seconds": 9.091309429000006,
+        "desktop_payload_sha256": "8de1c4060c9e4fd68ec5493a101f393d362c40ab2f667a7cced628d96f9ed755"
+      },
+      "slicer_preview": {
+        "status": "passed",
+        "exit_code": 0,
+        "Slicer_version": "5.12.4",
+        "seconds": 7.386123814000001,
+        "desktop_payload_sha256": "8de1c4060c9e4fd68ec5493a101f393d362c40ab2f667a7cced628d96f9ed755"
+      },
+      "usability": {
+        "status": "passed",
+        "exit_code": 0,
+        "Slicer_version": "5.12.4",
+        "seconds": 13.405337633999991,
+        "desktop_payload_sha256": "8de1c4060c9e4fd68ec5493a101f393d362c40ab2f667a7cced628d96f9ed755"
+      },
+      "slicer_research": {
+        "status": "passed",
+        "exit_code": 0,
+        "Slicer_version": "5.12.4",
+        "seconds": 11.802069950000003,
+        "desktop_payload_sha256": "8de1c4060c9e4fd68ec5493a101f393d362c40ab2f667a7cced628d96f9ed755"
+      },
+      "slicer_GRACE": {
+        "status": "passed",
+        "exit_code": 0,
+        "Slicer_version": "5.12.4",
+        "seconds": 7.085177627000007,
+        "desktop_payload_sha256": "8de1c4060c9e4fd68ec5493a101f393d362c40ab2f667a7cced628d96f9ed755"
+      }
+    },
+    "all_jobs_used_same_payload": true,
+    "Windows_native_tested": false,
+    "OpenGL_rendering_tested": false
+  },
+  "application_source_changed_from_approved_import": false,
+  "scientific_validation_claimed": false,
+  "Windows_interactive_test_independently_observed": false,
+  "public_downloads_enabled": false,
+  "messages_sent": false,
+  "documentation_receipt_commit_policy": "A following documentation-only commit records this exact checked code/workflow commit. No application, test, build or workflow files are changed by the receipt commit."
+}

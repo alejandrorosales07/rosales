@@ -4,6 +4,8 @@ This is an acceptance-test candidate. The complete records and test suite are in
 
 ## Repository setup on 9 November 2026
 
+**Hosted CI is now complete:** Windows and Ubuntu each passed 30 portable checks, the installed Linux backend passed 592 tests with three optional FEM skips, and all six native Linux Slicer integration jobs passed. See [HOSTED_VALIDATION.md](https://github.com/alejandrorosales07/rosales/blob/main/HOSTED_VALIDATION.md) and `records/repository_setup_20261109/hosted_ci_success.json` for the exact commit and retained artifact hashes. The initial Windows checkout and missing Linux library failures were fixed without changing application source. The historical candidate counts and execution limits below describe the earlier archive; the new hosted results supersede their statements that hosted CI and Windows locking had not run.
+
 The private source repository is [alejandrorosales07/rosales](https://github.com/alejandrorosales07/rosales). New repository checks are recorded separately in `records/repository_setup_20261109/` and in GitHub Actions. Counts below describe the imported candidate's recorded runs, not a fresh execution in this checkout. The portable model-free suite was rerun here with Python 3.12: **30 passed, 3 deselected**. Those three CLI/version cases require the backend dependencies and remain in the complete backend suite.
 
 The user reported successful fresh processing, interactive 3D viewing/rotation and reopening on the Windows laptop. The recovered messages did not supply hardware versions or instrumented results. This report is preserved separately from observed automated results and does not close the full acceptance procedure.
