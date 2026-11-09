@@ -1,0 +1,25 @@
+# Local Python environments, bytecode and build output
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+/software/build/
+/software/dist/
+
+# Generated CI downloads, fixtures, evidence and archives
+/ci-results/
+/ci-native/
+/ci-fixtures/
+/ci-slicer/
+/ci-slicer.tar.gz
+/Rosales_Desktop_*.zip
+/Rosales_Source_*.zip
+
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

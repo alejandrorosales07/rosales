@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "software_version": "0.25.1",
+  "Python": "3.12.14",
+  "neural_or_pipeline_dependencies_absent": {
+    "torch": true,
+    "monai": true,
+    "h5py": true,
+    "SimpleITK": true
+  },
+  "only_verification_and_display_workers_tested": true,
+  "neural_inference_claimed": false
+}

@@ -1,0 +1,11 @@
+{
+  "source_archive": "Rosales_Source_0251.zip",
+  "source_archive_sha256": "de02d034385306bb1469c6e2cf59095cb72f786dda75720b27ffbc5d1d178445",
+  "development_archive": "Rosales_Development_0251.zip",
+  "development_archive_sha256": "0e37f4f950734d00abdbb907bb36a79e38e1f6f550c15730f614effeecd2d554",
+  "import_basis": "All source files and current release records in the development archive; every development file matched the full source archive byte for byte before repository changes. Historical rendered images and older records remain in the full archive.",
+  "scientific_source_changes": false,
+  "neural_weights_or_participant_MRI_added": false,
+  "public_downloads_enabled": false,
+  "messages_sent": false
+}

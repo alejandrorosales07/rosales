@@ -1,0 +1,34 @@
+{
+  "product_name": "Rosales",
+  "candidate_version": "0.25.1",
+  "candidate_payload_sha256": "fffc3295ee525d9246a12307d13f808619e01ae5bbd28e479cbdff8d03a6506a",
+  "tester": null,
+  "tested_at_UTC": null,
+  "system": {
+    "Windows": null,
+    "WSL_distribution": null,
+    "Python": null,
+    "Slicer": null,
+    "CPU": null,
+    "RAM_GB": null
+  },
+  "steps": {
+    "matching_version_launch": "not_tested",
+    "viewing_setup": "not_tested",
+    "saved_result_open": "not_tested",
+    "native_masks_and_volumes": "not_tested",
+    "interactive_3D_and_display_smoothing": "not_tested",
+    "switch_and_reopen_results": "not_tested",
+    "fresh_processing": "not_tested",
+    "final_verification": "not_tested",
+    "FLAIR_presence_or_unavailability": "not_tested",
+    "cancel_and_resume": "not_tested",
+    "recovery_if_exercised": "not_tested",
+    "optional_GRACE_if_used": "not_tested",
+    "diagnostic_redaction": "not_tested"
+  },
+  "stage_timings_seconds": {},
+  "issues": [],
+  "anatomical_observations": [],
+  "notes": "Do not include participant identifiers. Not tested is not passed; earlier-version evidence stays with that version."
+}

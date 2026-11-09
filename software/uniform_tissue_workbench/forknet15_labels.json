@@ -1,0 +1,219 @@
+{
+  "schema_id": "forknetplus-15-v1",
+  "reference_source": "https://github.com/erashed/ForkNetPlus",
+  "labels": [
+    {
+      "id": 1,
+      "name": "Skin",
+      "rgba": [
+        0.9,
+        0.55,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Fat",
+      "rgba": [
+        1,
+        0.85,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Muscle",
+      "rgba": [
+        0.7,
+        0.3,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Bone_cortical",
+      "rgba": [
+        1,
+        0.95,
+        0.7,
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bone_cancellous",
+      "rgba": [
+        0.9,
+        0.65,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Cerebral_white_matter",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cerebral_grey_matter",
+      "rgba": [
+        0.55,
+        0.55,
+        0.55,
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Cerebellar_white_matter",
+      "rgba": [
+        0.7,
+        0.9,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Cerebellar_grey_matter",
+      "rgba": [
+        0.4,
+        0.65,
+        0.65,
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cerebrospinal_fluid",
+      "rgba": [
+        0.2,
+        0.3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Dura",
+      "rgba": [
+        0.4,
+        0.8,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Vitreous_humor",
+      "rgba": [
+        0.2,
+        0.8,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Lens_candidate",
+      "rgba": [
+        0.6,
+        0.2,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Mucosa",
+      "rgba": [
+        1,
+        0.5,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Blood_vessels",
+      "rgba": [
+        0.9,
+        0.1,
+        0.2,
+        1
+      ]
+    }
+  ],
+  "groups": {
+    "White matter": [
+      6,
+      8
+    ],
+    "Grey matter": [
+      7,
+      9
+    ],
+    "Brain and fluid": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "Skull": [
+      4,
+      5
+    ],
+    "Outer tissues": [
+      1,
+      2,
+      3
+    ],
+    "Eyes": [
+      12,
+      13
+    ]
+  },
+  "model_output_mapping": {
+    "G1": [
+      2,
+      6,
+      14,
+      11
+    ],
+    "G2": [
+      3,
+      5,
+      7,
+      12
+    ],
+    "G3": [
+      4,
+      9,
+      10,
+      15
+    ],
+    "G4": [
+      1,
+      8,
+      null,
+      13
+    ]
+  },
+  "whole_head_output": {
+    "group": 4,
+    "output": 3,
+    "not_a_tissue": true
+  },
+  "mapping_note": "Names follow evaluate.nb together with output_results.nb: bn exports as skull_cancellous_bone.mat; bc exports as skull_cortical_bone.mat. Do not infer meanings from abbreviated variable names. G4 Output4 is unnamed; Lens_candidate remains unverified and is excluded by default.",
+  "air_note": "No separate internal-air foreground label. Unlabelled voxels within Uniform stay unclassified."
+}

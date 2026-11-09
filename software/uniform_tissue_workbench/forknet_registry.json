@@ -1,0 +1,80 @@
+{
+  "repository": "https://github.com/erashed/ForkNetPlus",
+  "commit": "8655f76ed15999b26a5eb8975187417ed9091d7b",
+  "files": [
+    {
+      "filename": "FN4_Axi_G1_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "5376a0dae501ad62ba2a3b279fc3bef08a00871c7cc55b3dced1c5eb92e1072f",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Axi_G1_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Axi_G2_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "7aa51acee37a548991b391047140db10997c3d092a25d32c13547f18960d5d75",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Axi_G2_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Axi_G3_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "cfd8b0a299981f930d1faf110326a11ca67633af0e28ef13466afdfac025243b",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Axi_G3_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Axi_G4_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "a6422ee8583aab9eb6bda0868405666a05e37f296c7ba244227fdf7ae8703e2e",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Axi_G4_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Cor_G1_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "52dbc0c4ee3283749053e1d3653aea9f66370c9885d0cd096801e10f338dfb45",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Cor_G1_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Cor_G2_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "02b13e1b4602f0c8213943ad61289c7f1cf4825e438ad962629ca29493023f13",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Cor_G2_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Cor_G3_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "ae7f68cdf033af8b29178aec46c65aee2af181064dc2344c1b974b2925109ae6",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Cor_G3_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Cor_G4_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "e63ba79a68dcab089524db72ff54bddbe080ec10fc34f977c881d4f8a84b8915",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Cor_G4_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Sag_G1_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "293b77a608eafa3ff846f4b349573a832f24cc9efc1097c18a87e36bbc7358ee",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Sag_G1_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Sag_G2_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "7ffc6e630cc6194392b4cdae7c17e69f556558ec2b08443feb31907986008039",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Sag_G2_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Sag_G3_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "c3db182fa7c173d2e7e8f7e01d7e0868a3ca88d074b7a3f2abd0f696f90c51de",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Sag_G3_50_4.wlnet"
+    },
+    {
+      "filename": "FN4_Sag_G4_50_4.wlnet",
+      "bytes": 14360620,
+      "sha256": "9142ae5ba824eb46f54ca9df292f0582bdbe414fd81ad4b19426cb94cf61b388",
+      "url": "https://raw.githubusercontent.com/erashed/ForkNetPlus/8655f76ed15999b26a5eb8975187417ed9091d7b/net/FN4_Sag_G4_50_4.wlnet"
+    }
+  ],
+  "weights_bundled": false,
+  "license_note": "No explicit license file was found in the inspected ForkNetPlus repository. Download upstream models separately for research evaluation; no upstream weights or notebooks are bundled."
+}

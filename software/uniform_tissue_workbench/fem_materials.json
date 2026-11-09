@@ -1,0 +1,160 @@
+{
+  "schema_id": "forknetplus-research-materials-v1",
+  "conductivity_unit": "S/m",
+  "status": "research_assumptions_require_review",
+  "materials": [
+    {
+      "id": 1,
+      "name": "Skin",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.465,
+      "basis": "literature",
+      "source": "https://github.com/andypotatohy/roast",
+      "note": "Standard ROAST parameter"
+    },
+    {
+      "id": 2,
+      "name": "Fat",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.25,
+      "basis": "literature",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Public 11-tissue ROAST research parameter set"
+    },
+    {
+      "id": 3,
+      "name": "Muscle",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.16,
+      "basis": "literature",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Public 11-tissue ROAST research parameter set"
+    },
+    {
+      "id": 4,
+      "name": "Bone_cortical",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.00552,
+      "basis": "literature",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Public 11-tissue ROAST research parameter set"
+    },
+    {
+      "id": 5,
+      "name": "Bone_cancellous",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.0214,
+      "basis": "literature",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Public 11-tissue ROAST research parameter set"
+    },
+    {
+      "id": 6,
+      "name": "Cerebral_white_matter",
+      "brain": true,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.126,
+      "basis": "literature",
+      "source": "https://github.com/andypotatohy/roast",
+      "note": "Standard ROAST parameter"
+    },
+    {
+      "id": 7,
+      "name": "Cerebral_grey_matter",
+      "brain": true,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.276,
+      "basis": "literature",
+      "source": "https://github.com/andypotatohy/roast",
+      "note": "Standard ROAST parameter"
+    },
+    {
+      "id": 8,
+      "name": "Cerebellar_white_matter",
+      "brain": true,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.126,
+      "basis": "assumed_proxy",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Proxy: corresponding cerebral tissue conductivity"
+    },
+    {
+      "id": 9,
+      "name": "Cerebellar_grey_matter",
+      "brain": true,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.276,
+      "basis": "assumed_proxy",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Proxy: corresponding cerebral tissue conductivity"
+    },
+    {
+      "id": 10,
+      "name": "Cerebrospinal_fluid",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 1.65,
+      "basis": "literature",
+      "source": "https://github.com/andypotatohy/roast",
+      "note": "Standard ROAST parameter"
+    },
+    {
+      "id": 11,
+      "name": "Dura",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.06,
+      "basis": "literature",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4122221/",
+      "note": "Dura research-model conductivity; literature uncertainty remains"
+    },
+    {
+      "id": 12,
+      "name": "Vitreous_humor",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.5,
+      "basis": "assumed_proxy",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Proxy: whole-eye value assigned to vitreous; not specifically validated"
+    },
+    {
+      "id": 13,
+      "name": "Lens_candidate",
+      "brain": false,
+      "identity_confirmed": false,
+      "conductivity_S_per_m": null,
+      "basis": "unverified",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Anatomical output identity and conductivity unresolved"
+    },
+    {
+      "id": 14,
+      "name": "Mucosa",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.16,
+      "basis": "assumed_proxy",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Proxy: muscle conductivity assigned to mucosa"
+    },
+    {
+      "id": 15,
+      "name": "Blood_vessels",
+      "brain": false,
+      "identity_confirmed": true,
+      "conductivity_S_per_m": 0.67,
+      "basis": "literature",
+      "source": "https://github.com/aa14av/roast-3.0/blob/cf41422dfc888b91320cef9c03e9685047d240fd/lib/ROAST/cond_11tis.mat",
+      "note": "Public 11-tissue ROAST research parameter set"
+    }
+  ],
+  "gel_conductivity_S_per_m": 0.3,
+  "electrode_conductivity_S_per_m": 59000000.0,
+  "anatomical_validation": false
+}

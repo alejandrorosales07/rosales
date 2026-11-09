@@ -1,0 +1,56 @@
+{
+  "product_name": "Rosales",
+  "candidate_version": "0.25.1",
+  "recorded_on": "2026-11-09",
+  "scope": "repository_setup_and_local_reproduction_not_public_release",
+  "portable_tests": {
+    "passed": 30,
+    "failed": 0,
+    "deselected": 3,
+    "evidence": "portable-local.xml"
+  },
+  "installed_backend": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "pytest": "9.0.2",
+    "exit_code": 0,
+    "tests": {
+      "passed": 592,
+      "failed": 0,
+      "skipped": 3,
+      "error": 0,
+      "warnings": 3
+    },
+    "all_loaded_workbench_modules_from_installed_wheel": true,
+    "source_resources_match_installed": true,
+    "resource_count": 102
+  },
+  "optional_FEM_skips": [
+    {
+      "name": "test_real_pinned_getdp_15_materials",
+      "reason": "Set FEM_TEST_CACHE to separately verified binaries"
+    },
+    {
+      "name": "test_real_cgal_anisotropic_reflected_voxel_centres",
+      "reason": "Set FEM_TEST_CACHE to separately verified binaries"
+    },
+    {
+      "name": "test_real_getdp_sparse_material_tags_ignore_dictionary_order",
+      "reason": "Set FEM_TEST_CACHE to separately verified binaries"
+    }
+  ],
+  "workflow_syntax_checked": true,
+  "action_commit_pins_verified_with_official_GitHub_repositories": true,
+  "native_Slicer_CI_library_added": "libxcb-cursor0",
+  "new_native_Slicer_run": false,
+  "hosted_CI_executed": false,
+  "github_upload_completed": false,
+  "github_repository": "https://github.com/alejandrorosales07/rosales",
+  "github_visibility_verified": "private",
+  "source_repository_modified": false,
+  "messages_sent": false,
+  "software_downloads_enabled": false,
+  "upload_review": "Automatic approval review blocked the source tree upload because the exact source/release payload authorization was not established. No retry or alternate upload was performed.",
+  "website": "https://rosales-mri.exoticbluebird2.chatgpt.site",
+  "website_audience_verified": "owner_only",
+  "website_modified": false
+}

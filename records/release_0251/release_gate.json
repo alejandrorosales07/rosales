@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "stale_or_failed_receipts_rejected": [
+    "status",
+    "exit_code",
+    "software_version",
+    "desktop_payload_sha256",
+    "Slicer_version",
+    "missing_record"
+  ],
+  "valid_current_receipt_accepted": true
+}

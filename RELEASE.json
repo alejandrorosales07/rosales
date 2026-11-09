@@ -1,0 +1,14 @@
+{
+  "software_version": "0.25.1",
+  "desktop_version": "0.25.1",
+  "stage": "acceptance_test_candidate",
+  "publication_approved": false,
+  "native_desktop_payload_sha256": "fffc3295ee525d9246a12307d13f808619e01ae5bbd28e479cbdff8d03a6506a",
+  "wheel_sha256": "9b1fe256cf95f3ce2bb49af8dafbe64267490f4b96ad5cab6984f1c8c6512b8e",
+  "desktop_archive_sha256": "ff2a9651db17a56817e09fe3b27bade0e5ad2778ea9ac42831de08567134bd7a",
+  "mask_smoothing": false,
+  "original_participant_exports_unchanged": true,
+  "default_numerical_pipeline_changed": false,
+  "Windows_interactive_tested": false,
+  "OpenGL_rendering_tested": false
+}

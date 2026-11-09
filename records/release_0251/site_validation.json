@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "product_name": "Rosales",
+  "desktop_viewport_width": 1363,
+  "mobile_iframe_viewport_width": 390,
+  "mobile_document_scroll_width": 375,
+  "example_three_plane_switch": true,
+  "overlay_visibility_toggle": true,
+  "input_method_switch": true,
+  "optional_FLAIR_explanation": true,
+  "Linux_Windows_guide_switch": true,
+  "mobile_menu_opens_and_closes_on_navigation": true,
+  "all_current_images_loaded": true,
+  "MRI_upload_or_contact_forms": 0,
+  "external_messages_sent": false,
+  "software_downloads_enabled": false,
+  "accuracy_validation_claimed": false,
+  "browser_error_observation": "Only Chrome-extension metadata errors observed; no page-script error was observed.",
+  "production_site_deployment": "pending"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "wheel_matches_source": true,
+  "bundle_resource_checksums": true,
+  "shared_geometry_and_workflow_identical": true,
+  "shared_desktop_experience_identical": true,
+  "canonical_version_copied": true,
+  "referenced_desktop_guides_bundled": true,
+  "observed_Windows_installation_pattern_fixture": true,
+  "Windows_setup_helpers_bundled": true,
+  "installers_refuse_missing_wheel_without_creating_environment": true,
+  "Linux_launcher_preserves_literal_arguments": true,
+  "Windows_launcher_executed": false
+}

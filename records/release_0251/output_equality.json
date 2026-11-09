@@ -1,0 +1,197 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "path": "T1_viewer.nrrd",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "Tissue_changes.seg.nrrd",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "Tissues_Original.seg.nrrd",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "Tissues_Revised.seg.nrrd",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "Unclassified_head.seg.nrrd",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "Unresolved_candidates.seg.nrrd",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "WMH_final_tissue_review.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "all_label_flags.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "all_label_review.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "all_label_slice_review.csv",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "all_label_volumes_and_review.csv",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "all_slices.csv",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "all_tissue_quality_after.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "all_tissue_quality_before.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "audit.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "changes.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "class_inventory.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "contact_sheet_coverage.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "evidence/base_changes.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "evidence/base_tissues.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "evidence/base_unclassified.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "evidence/post_changes.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "evidence/post_voxel_decisions.npz",
+      "kind": "arrays_exact"
+    },
+    {
+      "path": "evidence/scores.npz",
+      "kind": "arrays_exact"
+    },
+    {
+      "path": "evidence/voxel_decisions.npz",
+      "kind": "arrays_exact"
+    },
+    {
+      "path": "quality_after.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "quality_before.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "review_flags.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "review_region_ids.npz",
+      "kind": "arrays_exact"
+    },
+    {
+      "path": "source/T1.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "source/T2.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "source/T2_on_T1.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "source/Uniform.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "source/region_support.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "source/regions.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "source/tissues.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "spatial_review_queue.csv",
+      "kind": "bytes_exact"
+    },
+    {
+      "path": "spatial_review_queue.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "tissue_volumes.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "tissues_revised.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "transitions.json",
+      "kind": "measurements_exact"
+    },
+    {
+      "path": "unclassified_head.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    },
+    {
+      "path": "unresolved_candidates.nii.gz",
+      "kind": "native_image_exact",
+      "file_bytes_identical": true
+    }
+  ],
+  "compared_artifacts": 43,
+  "version_and_provenance_metadata_may_differ": true,
+  "neural_inference_rerun": false
+}

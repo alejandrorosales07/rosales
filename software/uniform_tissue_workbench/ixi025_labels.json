@@ -1,0 +1,178 @@
+{
+  "name": "ITIS IXI025 v1.0.0",
+  "reference_source": "https://github.com/ITISFoundation/IXI025",
+  "labels": [
+    {
+      "id": 1,
+      "name": "Skin",
+      "rgba": [
+        0.745098,
+        0.611765,
+        0.470588,
+        1.0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bone_cortical",
+      "rgba": [
+        0.929412,
+        0.839216,
+        0.584314,
+        1.0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Cerebrospinal_fluid",
+      "rgba": [
+        0.470588,
+        0.521569,
+        0.85098,
+        1.0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Air_internal",
+      "rgba": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "display_rgba": [
+        0.1,
+        0.8,
+        0.9,
+        1.0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Eyes",
+      "rgba": [
+        0.901961,
+        0.737255,
+        0.258824,
+        1.0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Cerebrum_grey_matter",
+      "rgba": [
+        0.498039,
+        0.498039,
+        0.498039,
+        1.0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Cerebrum_white_matter",
+      "rgba": [
+        0.894118,
+        0.894118,
+        0.894118,
+        1.0
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Other_tissues",
+      "rgba": [
+        0.984314,
+        0.976471,
+        0.211765,
+        0.5
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Visual_Nerve",
+      "rgba": [
+        0.0,
+        0.752941,
+        0.478431,
+        0.5
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Rectus_muscle",
+      "rgba": [
+        0.741176,
+        0.184314,
+        0.286275,
+        0.5
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Spinal_cord",
+      "rgba": [
+        0.0,
+        0.729412,
+        0.658824,
+        0.5
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Mucosa",
+      "rgba": [
+        1.0,
+        0.631373,
+        0.737255,
+        0.5
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Vein",
+      "rgba": [
+        0.0,
+        0.32549,
+        1.0,
+        0.5
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Artery",
+      "rgba": [
+        0.8,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Bone_cancellous",
+      "rgba": [
+        0.929412,
+        0.776471,
+        0.603922,
+        0.5
+      ]
+    }
+  ],
+  "groups": {
+    "Brain and fluid": [
+      3,
+      6,
+      7
+    ],
+    "Skull": [
+      2,
+      15
+    ],
+    "Eyes and nerves": [
+      5,
+      9,
+      10
+    ]
+  }
+}

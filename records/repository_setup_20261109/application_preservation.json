@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "application_source_byte_identical_to_import": true,
+  "changed_application_files": [],
+  "segmentation_defaults_changed": false,
+  "models_or_participant_MRI_added": false
+}

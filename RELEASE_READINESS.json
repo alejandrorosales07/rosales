@@ -1,0 +1,43 @@
+{
+  "software_version": "0.25.1",
+  "stage": "acceptance_test_candidate",
+  "publication_approved": false,
+  "pending": [
+    {
+      "item": "Windows + WSL acceptance, native locking and interactive rendering",
+      "procedure": "USER_ACCEPTANCE.md",
+      "status": "partial_user_report_not_independently_verified",
+      "evidence": "records/repository_setup_20261109/windows_user_report.json"
+    },
+    {
+      "item": "ForkNet+ permission for intended use and distribution",
+      "procedure": "PUBLICATION.md",
+      "status": "unresolved"
+    },
+    {
+      "item": "Hosted Windows/Ubuntu CI",
+      "procedure": ".github/workflows/validation.yml",
+      "status": "not_executed_here"
+    },
+    {
+      "item": "GRACE research desktop integration scope",
+      "procedure": "THIRD_PARTY_REVIEW.md",
+      "status": "clarification_pending"
+    },
+    {
+      "item": "LST exact weights/atlas terms and brainles-hd-bet conflicting license evidence",
+      "procedure": "THIRD_PARTY_REVIEW.md",
+      "status": "clarification_pending"
+    }
+  ],
+  "unsupported_claims": [
+    "perfect segmentation",
+    "clinically validated device",
+    "expert ground truth established",
+    "complete 15-tissue MATLAB ROAST execution"
+  ],
+  "public_deployment_performed": false,
+  "authors_contacted": false,
+  "product_name": "Rosales",
+  "messages_sent": false
+}

@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-11-04T18:49:02.085761+00:00",
+  "software_version": "0.10.0-dev",
+  "runtime_sha256": {
+    "auto_uniform.py": "5e95c4ccd4f4da6b55353f6ac8d966eb3dfb380e96097e62466ed879ad2a0517",
+    "auto_uniform_nifti.py": "14f4f7723daf9374a3a124a26bbf9dff238aa8584d46b416b34d18a8e1bb6174",
+    "surface_branches.py": "1ed159c3119bf63f75c424267e9d14d55a0175cf8008a7914ce66ec3380231b5",
+    "branch_roots.py": "c497806291aa9117e0da747315b759a7222e6efcae4837d3ea5ba130aeac319c",
+    "nifti_geometry.py": "49d4ff37494dc06030b4a49a3ddfe3c7e66c075d482a32f033920ef5f318dfa8",
+    "mri_boundary_refinement.py": "6044a956136fcd9dd8f7dc3b40e81b7724ae15ff8578b14fed5eb7b7c961723b",
+    "deep_recess_repair.py": "32d0c3f90e8fd5999d816004b381f3a91e81791eef240b0a0163f546cace0c33",
+    "propose_deep_recess_repair.py": "dc860a5de165cf7d91d90e2d5b35730ef50d2139c4a13ce844c6662521c2a3e8",
+    "uniform_validation.py": "a552db95d6aebfecc8165cc72065aa01dd395b6c09f583578163163e8b613482",
+    "quality_control.py": "034e59fd2b2436fbdc847e4fb9e23a97a1b2f6780b580383284ad02703eebc42",
+    "batch_runner.py": "0900826e5c29677c32e13c307ef0c4cced19cdfffc58dabaa140cbaba4263e0b",
+    "run_checks.py": "867fb1c6b952d50d6c91d64dabbdc94924136a4b60e7069177073fca847faf11"
+  },
+  "scope": "Engineering regression; independent anatomical accuracy not established",
+  "no_smoothing": true,
+  "mask_policy": "filled-envelope"
+}

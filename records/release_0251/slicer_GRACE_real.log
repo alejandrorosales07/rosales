@@ -1,0 +1,112 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+This plugin does not support createPlatformOpenGLContext!
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+When loading module  "CropVolume" , the dependency "ResampleScalarVectorDWIVolume" failed to be loaded.
+qSlicerMarkupsModulePrivate::addToolBar: no main window is available, toolbar is not added
+qSlicerSequencesModulePrivate::addToolBar: no main window is available, toolbar is not added
+qSlicerSceneViewsModulePrivate::addToolBar: no main window is available, toolbar is not added
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+"Volume" Reader has successfully read the file "/workspace/scratch/8383962541e7/fixtures/ON01016_GRACE11_0244/GRACE_prediction/review_case/inputs/MRI.nii.gz" "[0.61s]"
+"Volume" Reader has successfully read the file "/workspace/scratch/8383962541e7/fixtures/ON01016_GRACE11_0244/GRACE_prediction/review_case/volumes/tissues_predicted.nii.gz" "[0.06s]"
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+"Volume" Reader has successfully read the file "/workspace/scratch/8383962541e7/fixtures/ON01016_GRACE11_0244/GRACE_prediction/review_case/volumes/Uniform_generated.nii.gz" "[0.04s]"
+This plugin does not support propagateSizeHints()
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+"Volume" Reader has successfully read the file "/tmp/AutoUniformDesktop-83gl8yn_/imports/dda6253067f4117939da7aaad839c21fcaf1b61bee85bbf5de7a694c75689a52/files/ON01016_GRACE11_0244/GRACE_prediction/review_case/inputs/MRI.nii.gz" "[0.30s]"
+"Volume" Reader has successfully read the file "/tmp/AutoUniformDesktop-83gl8yn_/imports/dda6253067f4117939da7aaad839c21fcaf1b61bee85bbf5de7a694c75689a52/files/ON01016_GRACE11_0244/GRACE_prediction/review_case/volumes/tissues_predicted.nii.gz" "[0.07s]"
+"Volume" Reader has successfully read the file "/tmp/AutoUniformDesktop-83gl8yn_/imports/dda6253067f4117939da7aaad839c21fcaf1b61bee85bbf5de7a694c75689a52/files/ON01016_GRACE11_0244/GRACE_prediction/review_case/volumes/Uniform_generated.nii.gz" "[0.05s]"
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node
+Generic Warning: In vtkMRMLSubjectHierarchyNode.cxx, line 3745
+vtkMRMLSubjectHierarchyNode::GetSubjectHierarchyNode: Invalid scene given
+
+
+void qSlicerSubjectHierarchyPluginLogic::onNodeAboutToBeRemoved(vtkObject*, vtkObject*) : Failed to access subject hierarchy node

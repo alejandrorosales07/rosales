@@ -1,0 +1,1439 @@
+{
+  "name": "FastSurfer DKT cortical and subcortical labels",
+  "labels": [
+    {
+      "id": 2,
+      "name": "Left-Cerebral-White-Matter",
+      "hemisphere": "left",
+      "pair_key": "Cerebral-White-Matter",
+      "kind": "white_matter",
+      "rgba": [
+        0.9607843137254902,
+        0.9607843137254902,
+        0.9607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Left-Lateral-Ventricle",
+      "hemisphere": "left",
+      "pair_key": "Lateral-Ventricle",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.47058823529411764,
+        0.07058823529411765,
+        0.5254901960784314,
+        1.0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Left-Inf-Lat-Vent",
+      "hemisphere": "left",
+      "pair_key": "Inf-Lat-Vent",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.7686274509803922,
+        0.22745098039215686,
+        0.9803921568627451,
+        1.0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Left-Cerebellum-White-Matter",
+      "hemisphere": "left",
+      "pair_key": "Cerebellum-White-Matter",
+      "kind": "white_matter",
+      "rgba": [
+        0.8627450980392157,
+        0.9725490196078431,
+        0.6431372549019608,
+        1.0
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Left-Cerebellum-Cortex",
+      "hemisphere": "left",
+      "pair_key": "Cerebellum-Cortex",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.9019607843137255,
+        0.5803921568627451,
+        0.13333333333333333,
+        1.0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Left-Thalamus",
+      "hemisphere": "left",
+      "pair_key": "Thalamus",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.0,
+        0.4627450980392157,
+        0.054901960784313725,
+        1.0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Left-Caudate",
+      "hemisphere": "left",
+      "pair_key": "Caudate",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.47843137254901963,
+        0.7294117647058823,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Left-Putamen",
+      "hemisphere": "left",
+      "pair_key": "Putamen",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.9254901960784314,
+        0.050980392156862744,
+        0.6901960784313725,
+        1.0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Left-Pallidum",
+      "hemisphere": "left",
+      "pair_key": "Pallidum",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.047058823529411764,
+        0.18823529411764706,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "3rd-Ventricle",
+      "hemisphere": "unpaired",
+      "pair_key": "3rd-Ventricle",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.8,
+        0.7137254901960784,
+        0.5568627450980392,
+        1.0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "4th-Ventricle",
+      "hemisphere": "unpaired",
+      "pair_key": "4th-Ventricle",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.16470588235294117,
+        0.8,
+        0.6431372549019608,
+        1.0
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Brain-Stem",
+      "hemisphere": "unpaired",
+      "pair_key": "Brain-Stem",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.4666666666666667,
+        0.6235294117647059,
+        0.6901960784313725,
+        1.0
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Left-Hippocampus",
+      "hemisphere": "left",
+      "pair_key": "Hippocampus",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.8627450980392157,
+        0.8470588235294118,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Left-Amygdala",
+      "hemisphere": "left",
+      "pair_key": "Amygdala",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.403921568627451,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": 24,
+      "name": "CSF",
+      "hemisphere": "unpaired",
+      "pair_key": "CSF",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.23529411764705882,
+        0.23529411764705882,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Left-Accumbens-area",
+      "hemisphere": "left",
+      "pair_key": "Accumbens-area",
+      "kind": "subcortical_structure",
+      "rgba": [
+        1.0,
+        0.6470588235294118,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Left-VentralDC",
+      "hemisphere": "left",
+      "pair_key": "VentralDC",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.5686274509803921,
+        0.16470588235294117,
+        0.16470588235294117,
+        1.0
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Left-choroid-plexus",
+      "hemisphere": "left",
+      "pair_key": "choroid-plexus",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.0,
+        0.7843137254901961,
+        0.7843137254901961,
+        1.0
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Right-Cerebral-White-Matter",
+      "hemisphere": "right",
+      "pair_key": "Cerebral-White-Matter",
+      "kind": "white_matter",
+      "rgba": [
+        0.9607843137254902,
+        0.9607843137254902,
+        0.9607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Right-Lateral-Ventricle",
+      "hemisphere": "right",
+      "pair_key": "Lateral-Ventricle",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.47058823529411764,
+        0.07058823529411765,
+        0.5254901960784314,
+        1.0
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Right-Inf-Lat-Vent",
+      "hemisphere": "right",
+      "pair_key": "Inf-Lat-Vent",
+      "kind": "ventricle_or_CSF",
+      "rgba": [
+        0.7686274509803922,
+        0.22745098039215686,
+        0.9803921568627451,
+        1.0
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Right-Cerebellum-White-Matter",
+      "hemisphere": "right",
+      "pair_key": "Cerebellum-White-Matter",
+      "kind": "white_matter",
+      "rgba": [
+        0.8627450980392157,
+        0.9725490196078431,
+        0.6431372549019608,
+        1.0
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Right-Cerebellum-Cortex",
+      "hemisphere": "right",
+      "pair_key": "Cerebellum-Cortex",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.9019607843137255,
+        0.5803921568627451,
+        0.13333333333333333,
+        1.0
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Right-Thalamus",
+      "hemisphere": "right",
+      "pair_key": "Thalamus",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.0,
+        0.4627450980392157,
+        0.054901960784313725,
+        1.0
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Right-Caudate",
+      "hemisphere": "right",
+      "pair_key": "Caudate",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.47843137254901963,
+        0.7294117647058823,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Right-Putamen",
+      "hemisphere": "right",
+      "pair_key": "Putamen",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.9254901960784314,
+        0.050980392156862744,
+        0.6901960784313725,
+        1.0
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Right-Pallidum",
+      "hemisphere": "right",
+      "pair_key": "Pallidum",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.050980392156862744,
+        0.18823529411764706,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Right-Hippocampus",
+      "hemisphere": "right",
+      "pair_key": "Hippocampus",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.8627450980392157,
+        0.8470588235294118,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Right-Amygdala",
+      "hemisphere": "right",
+      "pair_key": "Amygdala",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.403921568627451,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Right-Accumbens-area",
+      "hemisphere": "right",
+      "pair_key": "Accumbens-area",
+      "kind": "subcortical_structure",
+      "rgba": [
+        1.0,
+        0.6470588235294118,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Right-VentralDC",
+      "hemisphere": "right",
+      "pair_key": "VentralDC",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.6470588235294118,
+        0.16470588235294117,
+        0.16470588235294117,
+        1.0
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Right-choroid-plexus",
+      "hemisphere": "right",
+      "pair_key": "choroid-plexus",
+      "kind": "subcortical_structure",
+      "rgba": [
+        0.0,
+        0.7843137254901961,
+        0.8666666666666667,
+        1.0
+      ]
+    },
+    {
+      "id": 77,
+      "name": "WM-hypointensities",
+      "hemisphere": "unpaired",
+      "pair_key": "WM-hypointensities",
+      "kind": "T1_hypointensity",
+      "rgba": [
+        0.7843137254901961,
+        0.27450980392156865,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "id": 1002,
+      "name": "ctx-lh-caudalanteriorcingulate",
+      "hemisphere": "left",
+      "pair_key": "caudalanteriorcingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.49019607843137253,
+        0.39215686274509803,
+        0.6274509803921569,
+        1.0
+      ]
+    },
+    {
+      "id": 1003,
+      "name": "ctx-lh-caudalmiddlefrontal",
+      "hemisphere": "left",
+      "pair_key": "caudalmiddlefrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.39215686274509803,
+        0.09803921568627451,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": 1005,
+      "name": "ctx-lh-cuneus",
+      "hemisphere": "left",
+      "pair_key": "cuneus",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.0784313725490196,
+        0.39215686274509803,
+        1.0
+      ]
+    },
+    {
+      "id": 1006,
+      "name": "ctx-lh-entorhinal",
+      "hemisphere": "left",
+      "pair_key": "entorhinal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.0784313725490196,
+        0.0392156862745098,
+        1.0
+      ]
+    },
+    {
+      "id": 1007,
+      "name": "ctx-lh-fusiform",
+      "hemisphere": "left",
+      "pair_key": "fusiform",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.7058823529411765,
+        0.8627450980392157,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1008,
+      "name": "ctx-lh-inferiorparietal",
+      "hemisphere": "left",
+      "pair_key": "inferiorparietal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.23529411764705882,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 1009,
+      "name": "ctx-lh-inferiortemporal",
+      "hemisphere": "left",
+      "pair_key": "inferiortemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.7058823529411765,
+        0.1568627450980392,
+        0.47058823529411764,
+        1.0
+      ]
+    },
+    {
+      "id": 1010,
+      "name": "ctx-lh-isthmuscingulate",
+      "hemisphere": "left",
+      "pair_key": "isthmuscingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.5490196078431373,
+        0.0784313725490196,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1011,
+      "name": "ctx-lh-lateraloccipital",
+      "hemisphere": "left",
+      "pair_key": "lateraloccipital",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.11764705882352941,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1012,
+      "name": "ctx-lh-lateralorbitofrontal",
+      "hemisphere": "left",
+      "pair_key": "lateralorbitofrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.13725490196078433,
+        0.29411764705882354,
+        0.19607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 1013,
+      "name": "ctx-lh-lingual",
+      "hemisphere": "left",
+      "pair_key": "lingual",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8823529411764706,
+        0.5490196078431373,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1014,
+      "name": "ctx-lh-medialorbitofrontal",
+      "hemisphere": "left",
+      "pair_key": "medialorbitofrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.7843137254901961,
+        0.13725490196078433,
+        0.29411764705882354,
+        1.0
+      ]
+    },
+    {
+      "id": 1015,
+      "name": "ctx-lh-middletemporal",
+      "hemisphere": "left",
+      "pair_key": "middletemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.6274509803921569,
+        0.39215686274509803,
+        0.19607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 1016,
+      "name": "ctx-lh-parahippocampal",
+      "hemisphere": "left",
+      "pair_key": "parahippocampal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.8627450980392157,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 1017,
+      "name": "ctx-lh-paracentral",
+      "hemisphere": "left",
+      "pair_key": "paracentral",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.23529411764705882,
+        0.8627450980392157,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 1018,
+      "name": "ctx-lh-parsopercularis",
+      "hemisphere": "left",
+      "pair_key": "parsopercularis",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.7058823529411765,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1019,
+      "name": "ctx-lh-parsorbitalis",
+      "hemisphere": "left",
+      "pair_key": "parsorbitalis",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.39215686274509803,
+        0.19607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 1020,
+      "name": "ctx-lh-parstriangularis",
+      "hemisphere": "left",
+      "pair_key": "parstriangularis",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.23529411764705882,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 1021,
+      "name": "ctx-lh-pericalcarine",
+      "hemisphere": "left",
+      "pair_key": "pericalcarine",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.47058823529411764,
+        0.39215686274509803,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 1022,
+      "name": "ctx-lh-postcentral",
+      "hemisphere": "left",
+      "pair_key": "postcentral",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.0784313725490196,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 1023,
+      "name": "ctx-lh-posteriorcingulate",
+      "hemisphere": "left",
+      "pair_key": "posteriorcingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.7058823529411765,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 1024,
+      "name": "ctx-lh-precentral",
+      "hemisphere": "left",
+      "pair_key": "precentral",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.23529411764705882,
+        0.0784313725490196,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 1025,
+      "name": "ctx-lh-precuneus",
+      "hemisphere": "left",
+      "pair_key": "precuneus",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.6274509803921569,
+        0.5490196078431373,
+        0.7058823529411765,
+        1.0
+      ]
+    },
+    {
+      "id": 1026,
+      "name": "ctx-lh-rostralanteriorcingulate",
+      "hemisphere": "left",
+      "pair_key": "rostralanteriorcingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.3137254901960784,
+        0.0784313725490196,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1027,
+      "name": "ctx-lh-rostralmiddlefrontal",
+      "hemisphere": "left",
+      "pair_key": "rostralmiddlefrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.29411764705882354,
+        0.19607843137254902,
+        0.49019607843137253,
+        1.0
+      ]
+    },
+    {
+      "id": 1028,
+      "name": "ctx-lh-superiorfrontal",
+      "hemisphere": "left",
+      "pair_key": "superiorfrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.8627450980392157,
+        0.6274509803921569,
+        1.0
+      ]
+    },
+    {
+      "id": 1029,
+      "name": "ctx-lh-superiorparietal",
+      "hemisphere": "left",
+      "pair_key": "superiorparietal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.7058823529411765,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 1030,
+      "name": "ctx-lh-superiortemporal",
+      "hemisphere": "left",
+      "pair_key": "superiortemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.5490196078431373,
+        0.8627450980392157,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 1031,
+      "name": "ctx-lh-supramarginal",
+      "hemisphere": "left",
+      "pair_key": "supramarginal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.3137254901960784,
+        0.6274509803921569,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 1034,
+      "name": "ctx-lh-transversetemporal",
+      "hemisphere": "left",
+      "pair_key": "transversetemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.5882352941176471,
+        0.5882352941176471,
+        0.7843137254901961,
+        1.0
+      ]
+    },
+    {
+      "id": 1035,
+      "name": "ctx-lh-insula",
+      "hemisphere": "left",
+      "pair_key": "insula",
+      "kind": "cortical_parcel",
+      "rgba": [
+        1.0,
+        0.7529411764705882,
+        0.12549019607843137,
+        1.0
+      ]
+    },
+    {
+      "id": 2002,
+      "name": "ctx-rh-caudalanteriorcingulate",
+      "hemisphere": "right",
+      "pair_key": "caudalanteriorcingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.49019607843137253,
+        0.39215686274509803,
+        0.6274509803921569,
+        1.0
+      ]
+    },
+    {
+      "id": 2003,
+      "name": "ctx-rh-caudalmiddlefrontal",
+      "hemisphere": "right",
+      "pair_key": "caudalmiddlefrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.39215686274509803,
+        0.09803921568627451,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": 2005,
+      "name": "ctx-rh-cuneus",
+      "hemisphere": "right",
+      "pair_key": "cuneus",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.0784313725490196,
+        0.39215686274509803,
+        1.0
+      ]
+    },
+    {
+      "id": 2006,
+      "name": "ctx-rh-entorhinal",
+      "hemisphere": "right",
+      "pair_key": "entorhinal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.0784313725490196,
+        0.0392156862745098,
+        1.0
+      ]
+    },
+    {
+      "id": 2007,
+      "name": "ctx-rh-fusiform",
+      "hemisphere": "right",
+      "pair_key": "fusiform",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.7058823529411765,
+        0.8627450980392157,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2008,
+      "name": "ctx-rh-inferiorparietal",
+      "hemisphere": "right",
+      "pair_key": "inferiorparietal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.23529411764705882,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 2009,
+      "name": "ctx-rh-inferiortemporal",
+      "hemisphere": "right",
+      "pair_key": "inferiortemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.7058823529411765,
+        0.1568627450980392,
+        0.47058823529411764,
+        1.0
+      ]
+    },
+    {
+      "id": 2010,
+      "name": "ctx-rh-isthmuscingulate",
+      "hemisphere": "right",
+      "pair_key": "isthmuscingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.5490196078431373,
+        0.0784313725490196,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2011,
+      "name": "ctx-rh-lateraloccipital",
+      "hemisphere": "right",
+      "pair_key": "lateraloccipital",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.11764705882352941,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2012,
+      "name": "ctx-rh-lateralorbitofrontal",
+      "hemisphere": "right",
+      "pair_key": "lateralorbitofrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.13725490196078433,
+        0.29411764705882354,
+        0.19607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 2013,
+      "name": "ctx-rh-lingual",
+      "hemisphere": "right",
+      "pair_key": "lingual",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8823529411764706,
+        0.5490196078431373,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2014,
+      "name": "ctx-rh-medialorbitofrontal",
+      "hemisphere": "right",
+      "pair_key": "medialorbitofrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.7843137254901961,
+        0.13725490196078433,
+        0.29411764705882354,
+        1.0
+      ]
+    },
+    {
+      "id": 2015,
+      "name": "ctx-rh-middletemporal",
+      "hemisphere": "right",
+      "pair_key": "middletemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.6274509803921569,
+        0.39215686274509803,
+        0.19607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 2016,
+      "name": "ctx-rh-parahippocampal",
+      "hemisphere": "right",
+      "pair_key": "parahippocampal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.8627450980392157,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 2017,
+      "name": "ctx-rh-paracentral",
+      "hemisphere": "right",
+      "pair_key": "paracentral",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.23529411764705882,
+        0.8627450980392157,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 2018,
+      "name": "ctx-rh-parsopercularis",
+      "hemisphere": "right",
+      "pair_key": "parsopercularis",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.7058823529411765,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2019,
+      "name": "ctx-rh-parsorbitalis",
+      "hemisphere": "right",
+      "pair_key": "parsorbitalis",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.39215686274509803,
+        0.19607843137254902,
+        1.0
+      ]
+    },
+    {
+      "id": 2020,
+      "name": "ctx-rh-parstriangularis",
+      "hemisphere": "right",
+      "pair_key": "parstriangularis",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.23529411764705882,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 2021,
+      "name": "ctx-rh-pericalcarine",
+      "hemisphere": "right",
+      "pair_key": "pericalcarine",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.47058823529411764,
+        0.39215686274509803,
+        0.23529411764705882,
+        1.0
+      ]
+    },
+    {
+      "id": 2022,
+      "name": "ctx-rh-postcentral",
+      "hemisphere": "right",
+      "pair_key": "postcentral",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.0784313725490196,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 2023,
+      "name": "ctx-rh-posteriorcingulate",
+      "hemisphere": "right",
+      "pair_key": "posteriorcingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.8627450980392157,
+        0.7058823529411765,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 2024,
+      "name": "ctx-rh-precentral",
+      "hemisphere": "right",
+      "pair_key": "precentral",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.23529411764705882,
+        0.0784313725490196,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 2025,
+      "name": "ctx-rh-precuneus",
+      "hemisphere": "right",
+      "pair_key": "precuneus",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.6274509803921569,
+        0.5490196078431373,
+        0.7058823529411765,
+        1.0
+      ]
+    },
+    {
+      "id": 2026,
+      "name": "ctx-rh-rostralanteriorcingulate",
+      "hemisphere": "right",
+      "pair_key": "rostralanteriorcingulate",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.3137254901960784,
+        0.0784313725490196,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2027,
+      "name": "ctx-rh-rostralmiddlefrontal",
+      "hemisphere": "right",
+      "pair_key": "rostralmiddlefrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.29411764705882354,
+        0.19607843137254902,
+        0.49019607843137253,
+        1.0
+      ]
+    },
+    {
+      "id": 2028,
+      "name": "ctx-rh-superiorfrontal",
+      "hemisphere": "right",
+      "pair_key": "superiorfrontal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.8627450980392157,
+        0.6274509803921569,
+        1.0
+      ]
+    },
+    {
+      "id": 2029,
+      "name": "ctx-rh-superiorparietal",
+      "hemisphere": "right",
+      "pair_key": "superiorparietal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.0784313725490196,
+        0.7058823529411765,
+        0.5490196078431373,
+        1.0
+      ]
+    },
+    {
+      "id": 2030,
+      "name": "ctx-rh-superiortemporal",
+      "hemisphere": "right",
+      "pair_key": "superiortemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.5490196078431373,
+        0.8627450980392157,
+        0.8627450980392157,
+        1.0
+      ]
+    },
+    {
+      "id": 2031,
+      "name": "ctx-rh-supramarginal",
+      "hemisphere": "right",
+      "pair_key": "supramarginal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.3137254901960784,
+        0.6274509803921569,
+        0.0784313725490196,
+        1.0
+      ]
+    },
+    {
+      "id": 2034,
+      "name": "ctx-rh-transversetemporal",
+      "hemisphere": "right",
+      "pair_key": "transversetemporal",
+      "kind": "cortical_parcel",
+      "rgba": [
+        0.5882352941176471,
+        0.5882352941176471,
+        0.7843137254901961,
+        1.0
+      ]
+    },
+    {
+      "id": 2035,
+      "name": "ctx-rh-insula",
+      "hemisphere": "right",
+      "pair_key": "insula",
+      "kind": "cortical_parcel",
+      "rgba": [
+        1.0,
+        0.7529411764705882,
+        0.12549019607843137,
+        1.0
+      ]
+    }
+  ],
+  "groups": {
+    "Left hemisphere": [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      17,
+      18,
+      26,
+      28,
+      31,
+      1002,
+      1003,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1034,
+      1035
+    ],
+    "Right hemisphere": [
+      41,
+      43,
+      44,
+      46,
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      58,
+      60,
+      63,
+      2002,
+      2003,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031,
+      2034,
+      2035
+    ],
+    "Cortical regions": [
+      1002,
+      1003,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1034,
+      1035,
+      2002,
+      2003,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031,
+      2034,
+      2035
+    ],
+    "Subcortical structures": [
+      8,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      26,
+      28,
+      31,
+      47,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      58,
+      60,
+      63
+    ],
+    "Lateral ventricles": [
+      4,
+      5,
+      43,
+      44
+    ],
+    "White matter": [
+      2,
+      7,
+      41,
+      46
+    ]
+  },
+  "source_commit": "1dc024735371f65bc4b94a272cf596be6ddf4f21",
+  "region_label_count": 95,
+  "provenance": "Official network LUT with hemisphere labels from FreeSurferColorLUT.txt",
+  "T1_hypointensity_label_77_is_not_a_FLAIR_WMH_measurement": true
+}

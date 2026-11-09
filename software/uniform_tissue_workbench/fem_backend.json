@@ -1,0 +1,18 @@
+{
+  "getdp.tgz": {
+    "url": "https://getdp.info/bin/Linux/getdp-3.5.0-Linux64c.tgz",
+    "size": 12231169,
+    "sha256": "d3c28fa18f20d6147b4c7367d4dd802e9f7ddb58c608688bbb71919dbca8041d"
+  },
+  "cgalmesh": {
+    "url": "https://raw.githubusercontent.com/andypotatohy/roast/a85ca4c883ae6e70125af54421ebae9b3886bc3a/lib/iso2mesh/bin/cgalmesh.mexa64",
+    "size": 1399468,
+    "sha256": "adf337bb6b323d5f9617af900e016db6a6ad763309933f2a98364e65ff89c05d"
+  },
+  "getdp_binary": {
+    "size": 37760072,
+    "sha256": "49d44b1dfe13d9f9b63f8dfe37914af8947f856feebac13fbb6989a41aa88e51"
+  },
+  "GetDP_version": "3.5.0",
+  "ROAST_source_commit": "a85ca4c883ae6e70125af54421ebae9b3886bc3a"
+}

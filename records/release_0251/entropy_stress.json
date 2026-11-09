@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "processes": 60,
+  "trials": 1800,
+  "seconds": 150.69094863700002,
+  "worst": {
+    "slab_vs_oracle": 1.8466102602587853e-07,
+    "full_vs_oracle": 1.8466102602587853e-07,
+    "slab_vs_full": 1.1920928955078125e-07
+  },
+  "failures": [],
+  "production_algorithm_changed": false,
+  "tolerances_relaxed": false
+}

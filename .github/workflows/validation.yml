@@ -1,0 +1,83 @@
+name: Segmentation software validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  portable-lock-and-protocol:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pytest==9.0.2
+      - name: Crash locks, concurrency, protocol, resources and redaction
+        env:
+          PYTHONPATH: software
+        run: python -m pytest software/tests/test_desktop_maintenance.py software/tests/test_resources_diagnostics.py software/tests/test_desktop_worker_chain.py -q -k "not real_cli and not current_workbench_version_guard" --junitxml=ci-results/portable-tests.xml
+      - name: Keep portable test evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: portable-test-evidence-${{ matrix.os }}
+          path: ci-results/
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install torch==2.6.0+cpu --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements_test.lock
+      - name: Build the actual desktop payload
+        run: |
+          python -m build --wheel --no-isolation software --outdir software/dist
+          python scripts/package_desktop.py
+          python -m pip install --no-deps software/dist/*.whl
+      - name: Installed backend and generated synthetic MRI cases
+        run: python scripts/check_installed_release.py --source software --output ci-results/installed-runtime.json
+      - name: Keep test evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: backend-test-evidence
+          path: ci-results/
+  native-slicer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Prepare headless Linux prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libpulse0 libxtst6 libglu1-mesa libxcb-cursor0
+          python -m venv .venv
+          .venv/bin/python -m pip install build==1.3.0 setuptools==84.2.1 wheel==0.48.0 PyQt5==5.15.11 PyQt5-Qt5==5.15.2
+          .venv/bin/python -m build --wheel --no-isolation software --outdir software/dist
+          .venv/bin/python -m pip install software/dist/*.whl
+          .venv/bin/python scripts/package_desktop.py
+      - name: Verified Slicer runtime and synthetic fixtures
+        run: |
+          .venv/bin/python scripts/fetch_slicer_for_checks.py --archive ci-slicer.tar.gz --directory ci-slicer
+          .venv/bin/python scripts/make_validation_fixtures.py --output ci-fixtures
+      - name: Actual Qt, MRML, process wrapper and viewing environment
+        env:
+          QT_QPA_PLATFORM: offscreen
+          QT_QPA_OFFSCREEN_NO_GLX: '1'
+          QT_QPA_PLATFORM_PLUGIN_PATH: ${{ github.workspace }}/.venv/lib/python3.12/site-packages/PyQt5/Qt5/plugins
+        run: |
+          .venv/bin/python scripts/run_slicer_validation.py --slicer ci-slicer/Slicer-5.12.4-linux-amd64/Slicer --case ci-fixtures/synthetic/review --descriptor ci-fixtures/descriptors/synthetic/desktop.json --python .venv/bin/python --review-python .venv/bin/python --grace-case ci-fixtures/grace_synthetic/GRACE_prediction --grace-descriptor ci-fixtures/descriptors/GRACE/desktop.json --fields ci-fixtures/fields --output ci-native --only slicer_synthetic lifecycle_synthetic slicer_preview usability slicer_research slicer_GRACE
+      - name: Keep native integration evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: slicer-native-evidence
+          path: ci-native/

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "actual_Qt_version": "5.15.2",
+  "production_layout_method_executed": true,
+  "detached_module_with_separate_main_window_passed": true,
+  "attachment_resize_cycles": 500,
+  "native_Windows_Slicer_executed": false,
+  "OpenGL_rendering_tested": false,
+  "scientific_inference_executed": false
+}

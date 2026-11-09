@@ -1,0 +1,12 @@
+{
+  "format": "native-tissue-reference-v1",
+  "MRI_sha256": "REPLACE_WITH_EXACT_SOURCE_T1_FILE_SHA256",
+  "schema_sha256": "dd5186d6585e4e240bf02dbcaf7cd630b957cab854cbad9a1a8d0e62548b69fa",
+  "reference_role": "CHOOSE_manual_expert_manual_nonexpert_OR_algorithm_output",
+  "independent_of_prediction": null,
+  "coverage": "CHOOSE_full_volume_OR_partial_annotation",
+  "zero_label_is_valid": null,
+  "description": "REPLACE_WITH_ACTUAL_REFERENCE_PROVENANCE_AND_METHOD",
+  "rater_count": null,
+  "algorithm": null
+}

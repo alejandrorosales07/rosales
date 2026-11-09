@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "session_log_created": true,
+  "enable_idempotent": true,
+  "controlled_native_crash_trace_persisted": true,
+  "unwritable_primary_directory_fallback": true,
+  "old_installation_blocked_before_module_selection": true,
+  "current_installation_selected": true,
+  "missing_module_reported": true,
+  "native_Windows_Slicer_executed": false
+}

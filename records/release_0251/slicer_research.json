@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "Slicer_version": "5.12.4",
+  "Qt_version": "5.15.2",
+  "four_tab_workflow_retained": true,
+  "QC_private_worker_and_verified_resume": true,
+  "method_comparison_worker": true,
+  "Jbrain_derivation_and_PDJ_private_workers": true,
+  "repeated_research_overlay_replacement": true,
+  "opacity_preserves_binary_masks": true,
+  "GRACE_11_and_ForkNet_14_identities_distinct": true,
+  "T1_only_lesion_analysis_refused": true,
+  "separate_GRACE_setup_arguments_checked": true,
+  "original_inputs_unchanged": true,
+  "neural_inference_in_this_UI_test": false,
+  "Windows_interactive_tested": false,
+  "OpenGL_rendering_tested": false,
+  "exit_code": 0,
+  "software_version": "0.25.1",
+  "desktop_payload_sha256": "fffc3295ee525d9246a12307d13f808619e01ae5bbd28e479cbdff8d03a6506a",
+  "seconds": 56.33250156599979,
+  "host_platform": "linux"
+}

@@ -1,0 +1,1849 @@
+{
+  "product_name": "Rosales",
+  "candidate_version": "0.25.1",
+  "intended_repository": "https://github.com/alejandrorosales07/rosales",
+  "intended_visibility": "private",
+  "manifest_excludes_itself": true,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 185,
+      "sha256": "2505af5db72ecb986f6f31d6c4422cbabb8fee3e143326ae8c8ab2af768bddc0"
+    },
+    {
+      "path": ".github/workflows/validation.yml",
+      "size_bytes": 4412,
+      "sha256": "cbd90ab3092cfcde839d4d938f48a5ea86a80cfdfed6bf14195ad96d5a15ce2d"
+    },
+    {
+      "path": ".gitignore",
+      "size_bytes": 420,
+      "sha256": "04fa4e2a537154f021f27e1041f3a42fe5c1f047b02de096eb5c21c2163c0423"
+    },
+    {
+      "path": "ANATOMY.md",
+      "size_bytes": 11782,
+      "sha256": "62f239d5f55feb9cb10834043383185a4070213699943d3a4630eb3cc0cbe6d9"
+    },
+    {
+      "path": "BASE_PIPELINE_0150.md",
+      "size_bytes": 2912,
+      "sha256": "ca177eb2cee939f463602f8a54a7df6e70f07cc8cb7f2c19ebd1f37e15f8c0d6"
+    },
+    {
+      "path": "BASE_TESTING_0150.md",
+      "size_bytes": 2643,
+      "sha256": "3ff6189091e9e1ac7a744d1644b2fe2aab0e8e84b6da60d8e1e7a5a2015613e7"
+    },
+    {
+      "path": "BASE_TESTING_0160.md",
+      "size_bytes": 4463,
+      "sha256": "338e909f50a7cd25558180f99b982db54f986aa7f563cea6fc32ce84ec08feb6"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 5764,
+      "sha256": "ef34a1c0e880e87c3d119113eadb8853db99b4e6293bde9d62916688f44ea35c"
+    },
+    {
+      "path": "CHANGES_0180.md",
+      "size_bytes": 1338,
+      "sha256": "b8592d23e3afdf1dbc17d1307081c794eb49a20f83126493355353d0336bab18"
+    },
+    {
+      "path": "CHANGES_0190.md",
+      "size_bytes": 2130,
+      "sha256": "e12cd3d71eade9ed38add86aed3a41c7bd002996a319b8db1f62a0d8e8427376"
+    },
+    {
+      "path": "CHANGES_0200.md",
+      "size_bytes": 1650,
+      "sha256": "9e57d4ee96eba61f615c3aa9ba03bbcbf33463133eba056baa9bc9f3a680bd30"
+    },
+    {
+      "path": "CHANGES_0210.md",
+      "size_bytes": 2196,
+      "sha256": "d7ddb35ab1d386e624e481789edbbe90e3334310ea4386a84bc4130dbbd92c51"
+    },
+    {
+      "path": "CHANGES_0220.md",
+      "size_bytes": 1726,
+      "sha256": "3ea8511b4e294e7b6eff8bed40ef1c7aaf90bd02b1d57876433541b09c1f6d36"
+    },
+    {
+      "path": "CHANGES_0230.md",
+      "size_bytes": 1221,
+      "sha256": "d84763a6347cb92eee2f83f581b8b657f3fc09db4e3cc1945a65d80eeecd508a"
+    },
+    {
+      "path": "CHANGES_0240.md",
+      "size_bytes": 2490,
+      "sha256": "9a839489f74178eb6d1eb638baf16163ccdcda6f6cb096fe36725232ea171f6f"
+    },
+    {
+      "path": "CHANGES_0241.md",
+      "size_bytes": 720,
+      "sha256": "526a27a20e8ebde7b84ecfa10f73118a4c1a9bda1a3ff5fdc26662d641c18c45"
+    },
+    {
+      "path": "CHANGES_0242.md",
+      "size_bytes": 1107,
+      "sha256": "76c74921076c185c3eba6b5fe79681e8d23efd64e94fb12225b6bbfa5b16b11f"
+    },
+    {
+      "path": "CLI_GUIDE.md",
+      "size_bytes": 3866,
+      "sha256": "68bd183d948e135a176999f7a67039322a96a7c380ec6cac71427589a3258ac0"
+    },
+    {
+      "path": "CODE_OWNERSHIP.md",
+      "size_bytes": 1369,
+      "sha256": "64be6046dab69d2f3884e7bfccc6f8a68ad3bb28749947d0656addc94776f9a2"
+    },
+    {
+      "path": "DATA_ATTRIBUTION.txt",
+      "size_bytes": 408,
+      "sha256": "2369b4541e9c7796dd3c6ad3f54e1d739a482637e13306fa4868cd63d2c4a30e"
+    },
+    {
+      "path": "DEPENDENCY_LICENSE_INVENTORY.json",
+      "size_bytes": 107640,
+      "sha256": "e052d36879db453be4898e071f5acee55d1825ed6cc9c5246e3f125058328de5"
+    },
+    {
+      "path": "FASTSURFER_LICENSE.txt",
+      "size_bytes": 10141,
+      "sha256": "cc4d4de0920b0d3912203b5d9aa76728ac4a11087f55da9ea00576db7d1e34e2"
+    },
+    {
+      "path": "FEM.md",
+      "size_bytes": 10464,
+      "sha256": "61cad697ba648165b773384bcb6724e410b4c2fd79e156869eebe7cf82ae79f8"
+    },
+    {
+      "path": "FEM_SOURCES.md",
+      "size_bytes": 3247,
+      "sha256": "67985e4cd4c7e2037e1dc8ad3a4e6468eae0235c8814f2742aa488e1f71eac4a"
+    },
+    {
+      "path": "GITHUB_UPLOAD_REVIEW.md",
+      "size_bytes": 3062,
+      "sha256": "a56487389f390a42cdacea86133d8e644b89d38517c344eeaf941b0bd4742e10"
+    },
+    {
+      "path": "GRACE_MODEL_LICENSE.txt",
+      "size_bytes": 2387,
+      "sha256": "e5bfed49fabe8f61f95d3bb177d1648b11f5466dde1b3cf969c3f629448350bf"
+    },
+    {
+      "path": "LABEL_MAPPING.md",
+      "size_bytes": 2262,
+      "sha256": "bbb2a081378afcd7a1c07a47660a97f58a436af4af0bd8dcf6b1b26492c717fb"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1074,
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "MAINTENANCE_REVIEW.md",
+      "size_bytes": 3504,
+      "sha256": "59c348e4bd1895057a85f2e88cb821d7906abd10c6a5666a7180996fec5c58d4"
+    },
+    {
+      "path": "MODELS_AND_DATA.md",
+      "size_bytes": 4153,
+      "sha256": "5ebf2c64eb79257a5ec2954f3902a2787e197e0942c928da082c1c6fa3f11f38"
+    },
+    {
+      "path": "PREVIOUS_0140_README.md",
+      "size_bytes": 7233,
+      "sha256": "a569539c96d730eec8b9ff012b85ead397b0b1b53660a05758ddb079c2dc83cc"
+    },
+    {
+      "path": "PREVIOUS_0160_README.md",
+      "size_bytes": 3415,
+      "sha256": "0b27f61de7684d78929707822d13223536d43871f4e1fa784ed899bef70bfba3"
+    },
+    {
+      "path": "PROCESSING.md",
+      "size_bytes": 4894,
+      "sha256": "7f45f137a9b98a74f6ab56c3f30005bce7d08dcccd6d74375216d33ced3b8d85"
+    },
+    {
+      "path": "PUBLICATION.md",
+      "size_bytes": 2442,
+      "sha256": "a3625f26787a35482fe218e3aba762488434ee3f08f76139fc1048115341cb54"
+    },
+    {
+      "path": "QUICK_START.md",
+      "size_bytes": 8263,
+      "sha256": "c5e75473fb70d39a4e0536fc37d5480dfcb3fd2503cb18ae319ba99c03d41b7c"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3981,
+      "sha256": "77877e603693a628bb2536860afed1d6e5bb6f1e072205b1ef7a85e28ad9ab17"
+    },
+    {
+      "path": "REFERENCE_VALIDATION.md",
+      "size_bytes": 3588,
+      "sha256": "d5ed879e26b6ce31eda8206a9f651a3a79d65412135d1782d3637a5ce309b99a"
+    },
+    {
+      "path": "REGIONS.md",
+      "size_bytes": 6471,
+      "sha256": "7ee85b9cdac6b372181e95d462998c546274e9bb070c0365fffe95758e62c8e0"
+    },
+    {
+      "path": "RELEASE.json",
+      "size_bytes": 623,
+      "sha256": "9e8a42c8430faca4bbc60f078f1e6bd6d19187c4001868c20f79d95f9aa4a460"
+    },
+    {
+      "path": "RELEASE_READINESS.json",
+      "size_bytes": 1360,
+      "sha256": "a7782f5a65fc9147d8dba0d878e5189cba27289b78530f8fc0a1d7ac243b954b"
+    },
+    {
+      "path": "RESEARCH.md",
+      "size_bytes": 8905,
+      "sha256": "93921743dcaccbcfbfeefba3c79aaa8c4ada4d1c786691398f6e997887d05bc4"
+    },
+    {
+      "path": "SOURCE_PACKAGE.md",
+      "size_bytes": 4807,
+      "sha256": "88a348fdce9c332c0e055329c861993017c5b42a2cf41b6f9fb67081f0065f6a"
+    },
+    {
+      "path": "SlicerAutoUniform/ANATOMY.md",
+      "size_bytes": 11782,
+      "sha256": "62f239d5f55feb9cb10834043383185a4070213699943d3a4630eb3cc0cbe6d9"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniform.py",
+      "size_bytes": 50587,
+      "sha256": "5269d3e2e9d5f86bc63f090bbd291db8ce1b133f598a74f792ecf76a312c40a5"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/__init__.py",
+      "size_bytes": 77,
+      "sha256": "2d742f30cf131530a02b3a8fd10b7440b7282afde7ea28156dc4b5c97f2ac179"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/_version.py",
+      "size_bytes": 107,
+      "sha256": "6086583f0d6d96294373c691c66499bc8ee1950c234de7c3b3522e6528c8e4db"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/assistant.py",
+      "size_bytes": 23236,
+      "sha256": "cbb2c67049e4fc1f47cf02666d8ddbf343a591c1cf4cba6701a94fcb2e7ae514"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/desktop_workflow.py",
+      "size_bytes": 142,
+      "sha256": "6132cef7ef9ed66acd1674419f75f11eed6e9d91e5349688d7df51c5fbe8d24b"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/diagnostics.py",
+      "size_bytes": 1971,
+      "sha256": "472b93a5ac706d0d1a8a86f53cc23bbf3bf3a30ffd59f62417929511b378b5a0"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/experience.py",
+      "size_bytes": 18204,
+      "sha256": "733084c48af15549f602aee3ef76021c01b0bc8a9e2abc45360df3b7a29b8241"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/geometry.py",
+      "size_bytes": 3739,
+      "sha256": "6fdf3d1de97e33a00a6c943af0c78c787b4bbf5b1c58b4934eeafd6a1c20a492"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/interface.py",
+      "size_bytes": 17718,
+      "sha256": "28d59b20aee2316602cddc05bd831f2613773e59e475f0e0f6c9499059250c84"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/research_tools.py",
+      "size_bytes": 18898,
+      "sha256": "dd3bdf844a6b354c5f8f97b0dd53128e461d7a3c24287159d2c8acb3b16a2185"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/scene_lifecycle.py",
+      "size_bytes": 3187,
+      "sha256": "bab98415aebfab3137c07914cdcbe48ee86e6f3c849827952e40989e26d89da9"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/viewer.py",
+      "size_bytes": 20747,
+      "sha256": "e5e1d2805eb2af5138b09c58e50bbcd65c4497e6d44f8b90c2e9d4fb0188ef6b"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/AutoUniformLib/workflow.py",
+      "size_bytes": 25052,
+      "sha256": "4560db5960b1ea3c6577c66e94bbc4885d9a78e545296431c294bed7088389a9"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/CMakeLists.txt",
+      "size_bytes": 342,
+      "sha256": "eb0a719ed2fea3233608c8029ec168a58b0976a210343f4343df3d980fe66b61"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/LICENSE",
+      "size_bytes": 1074,
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/MODELS_AND_DATA.md",
+      "size_bytes": 4153,
+      "sha256": "5ebf2c64eb79257a5ec2954f3902a2787e197e0942c928da082c1c6fa3f11f38"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/auto_uniform_tissue_workbench-0.25.1-py3-none-any.whl",
+      "size_bytes": 346863,
+      "sha256": "f6317463de7eeef381dd8b7a9d17d85b2752d0cc1fdba83e94cf2953d9105a28"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/bundle.json",
+      "size_bytes": 1339,
+      "sha256": "9a6e98c29ada78a0fe2ee00d89ec97c17d34cb0c33ee6319cb7ccf874ab47f3a"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/desktop_bootstrap.py",
+      "size_bytes": 8063,
+      "sha256": "fae9f4313c5d8c8d2f41831ed28485d3f94fc1bf20225c55625696cf56412797"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/desktop_workflow.py",
+      "size_bytes": 25052,
+      "sha256": "4560db5960b1ea3c6577c66e94bbc4885d9a78e545296431c294bed7088389a9"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/install_grace.py",
+      "size_bytes": 2341,
+      "sha256": "d3da05989ad5ff7e4e43966f339d3eea2956695ceac64958063080c94949d7fd"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/install_pipeline.py",
+      "size_bytes": 4616,
+      "sha256": "0168edc60113d333e6be5bdfff076f5fb07bc835351346ec4a1d7b21d9dfae00"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/install_regions.py",
+      "size_bytes": 3157,
+      "sha256": "24b6478df5d8923084195d26e09fba67f3845bc93fce7591d6591082b9f1091b"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/install_review.py",
+      "size_bytes": 1282,
+      "sha256": "4d47bebd99861c2afe163d02ea1412081ef5f3851f92b3f0bbc7ad7e2c26f3fb"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/make_field_provenance.py",
+      "size_bytes": 4190,
+      "sha256": "52a37ce83e504ef9b67a0ea17d973e2f98d10fef3342e172c70696a0f6ebff26"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/requirements_regions.lock",
+      "size_bytes": 1057,
+      "sha256": "6a18b5acac71e9645477bf159f5b52d4b3e4c7d29862f2f3db0524e0f1614ac8"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Backend/requirements_runtime.lock",
+      "size_bytes": 1222,
+      "sha256": "ac2f92288b669f1f4d77d572a6105244bcb961335128e88109394fb8bdb57984"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Icons/AutoUniform.svg",
+      "size_bytes": 459,
+      "sha256": "864530fa844b743d7805662d09377fd25d64a7a9f66eefd82ad3d7f76c1d95f8"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Windows/InstallUbuntu.ps1",
+      "size_bytes": 682,
+      "sha256": "1a2f65b625ab9c91b6f2fa9d13fed8b577b7b95f745065f4a9c6262c3420d14f"
+    },
+    {
+      "path": "SlicerAutoUniform/AutoUniform/Resources/Windows/PreparePython.sh",
+      "size_bytes": 572,
+      "sha256": "b92019faf06ea2eed5544e0e9eb129614c19740903389155ebd24e1fbb53622b"
+    },
+    {
+      "path": "SlicerAutoUniform/CHANGELOG.md",
+      "size_bytes": 5764,
+      "sha256": "ef34a1c0e880e87c3d119113eadb8853db99b4e6293bde9d62916688f44ea35c"
+    },
+    {
+      "path": "SlicerAutoUniform/CLI_GUIDE.md",
+      "size_bytes": 3866,
+      "sha256": "68bd183d948e135a176999f7a67039322a96a7c380ec6cac71427589a3258ac0"
+    },
+    {
+      "path": "SlicerAutoUniform/CMakeLists.txt",
+      "size_bytes": 514,
+      "sha256": "0a87a46dee0e5c6cdc3ce9b152823a344e50cbacb28b1c32f7525700ad1e94d9"
+    },
+    {
+      "path": "SlicerAutoUniform/CODE_OWNERSHIP.md",
+      "size_bytes": 1369,
+      "sha256": "64be6046dab69d2f3884e7bfccc6f8a68ad3bb28749947d0656addc94776f9a2"
+    },
+    {
+      "path": "SlicerAutoUniform/DEPENDENCY_LICENSE_INVENTORY.json",
+      "size_bytes": 107640,
+      "sha256": "e052d36879db453be4898e071f5acee55d1825ed6cc9c5246e3f125058328de5"
+    },
+    {
+      "path": "SlicerAutoUniform/FASTSURFER_LICENSE.txt",
+      "size_bytes": 10141,
+      "sha256": "cc4d4de0920b0d3912203b5d9aa76728ac4a11087f55da9ea00576db7d1e34e2"
+    },
+    {
+      "path": "SlicerAutoUniform/FEM.md",
+      "size_bytes": 10464,
+      "sha256": "61cad697ba648165b773384bcb6724e410b4c2fd79e156869eebe7cf82ae79f8"
+    },
+    {
+      "path": "SlicerAutoUniform/FEM_SOURCES.md",
+      "size_bytes": 3247,
+      "sha256": "67985e4cd4c7e2037e1dc8ad3a4e6468eae0235c8814f2742aa488e1f71eac4a"
+    },
+    {
+      "path": "SlicerAutoUniform/GRACE_MODEL_LICENSE.txt",
+      "size_bytes": 2387,
+      "sha256": "e5bfed49fabe8f61f95d3bb177d1648b11f5466dde1b3cf969c3f629448350bf"
+    },
+    {
+      "path": "SlicerAutoUniform/LICENSE",
+      "size_bytes": 1074,
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "SlicerAutoUniform/Launch_Auto_Uniform.cmd",
+      "size_bytes": 131,
+      "sha256": "737b7b1a638efef00c76ab9e2745a5265d8f7f831a9168c12f6b3f8a9a2d75a9"
+    },
+    {
+      "path": "SlicerAutoUniform/Launch_Auto_Uniform.ps1",
+      "size_bytes": 2690,
+      "sha256": "e4650c7b9ae1895d3322cfe2a57b0da560ec9ac4929e8a7dae7ca9a70ec1a5cb"
+    },
+    {
+      "path": "SlicerAutoUniform/Launch_Rosales.cmd",
+      "size_bytes": 131,
+      "sha256": "737b7b1a638efef00c76ab9e2745a5265d8f7f831a9168c12f6b3f8a9a2d75a9"
+    },
+    {
+      "path": "SlicerAutoUniform/MAINTENANCE_REVIEW.md",
+      "size_bytes": 3504,
+      "sha256": "59c348e4bd1895057a85f2e88cb821d7906abd10c6a5666a7180996fec5c58d4"
+    },
+    {
+      "path": "SlicerAutoUniform/MODELS_AND_DATA.md",
+      "size_bytes": 4153,
+      "sha256": "5ebf2c64eb79257a5ec2954f3902a2787e197e0942c928da082c1c6fa3f11f38"
+    },
+    {
+      "path": "SlicerAutoUniform/PREVIOUS_0140_README.md",
+      "size_bytes": 7233,
+      "sha256": "a569539c96d730eec8b9ff012b85ead397b0b1b53660a05758ddb079c2dc83cc"
+    },
+    {
+      "path": "SlicerAutoUniform/PROCESSING.md",
+      "size_bytes": 4894,
+      "sha256": "7f45f137a9b98a74f6ab56c3f30005bce7d08dcccd6d74375216d33ced3b8d85"
+    },
+    {
+      "path": "SlicerAutoUniform/PUBLICATION.md",
+      "size_bytes": 2442,
+      "sha256": "a3625f26787a35482fe218e3aba762488434ee3f08f76139fc1048115341cb54"
+    },
+    {
+      "path": "SlicerAutoUniform/QUICK_START.md",
+      "size_bytes": 8263,
+      "sha256": "c5e75473fb70d39a4e0536fc37d5480dfcb3fd2503cb18ae319ba99c03d41b7c"
+    },
+    {
+      "path": "SlicerAutoUniform/README.md",
+      "size_bytes": 3981,
+      "sha256": "77877e603693a628bb2536860afed1d6e5bb6f1e072205b1ef7a85e28ad9ab17"
+    },
+    {
+      "path": "SlicerAutoUniform/REFERENCE_VALIDATION.md",
+      "size_bytes": 3588,
+      "sha256": "d5ed879e26b6ce31eda8206a9f651a3a79d65412135d1782d3637a5ce309b99a"
+    },
+    {
+      "path": "SlicerAutoUniform/REGIONS.md",
+      "size_bytes": 6471,
+      "sha256": "7ee85b9cdac6b372181e95d462998c546274e9bb070c0365fffe95758e62c8e0"
+    },
+    {
+      "path": "SlicerAutoUniform/RELEASE_READINESS.json",
+      "size_bytes": 1360,
+      "sha256": "a7782f5a65fc9147d8dba0d878e5189cba27289b78530f8fc0a1d7ac243b954b"
+    },
+    {
+      "path": "SlicerAutoUniform/RESEARCH.md",
+      "size_bytes": 8905,
+      "sha256": "93921743dcaccbcfbfeefba3c79aaa8c4ada4d1c786691398f6e997887d05bc4"
+    },
+    {
+      "path": "SlicerAutoUniform/SOURCE_PACKAGE.md",
+      "size_bytes": 4807,
+      "sha256": "88a348fdce9c332c0e055329c861993017c5b42a2cf41b6f9fb67081f0065f6a"
+    },
+    {
+      "path": "SlicerAutoUniform/START_HERE.txt",
+      "size_bytes": 901,
+      "sha256": "35e041ad28a6f0587b589dfa4fa4d2411ad2a594145a1dab1ea7f3ffd6be28aa"
+    },
+    {
+      "path": "SlicerAutoUniform/Start_Auto_Uniform.py",
+      "size_bytes": 1289,
+      "sha256": "a19f484431c6d7955e0d706edac280672c85331e30f10e43de650fe0e2494fed"
+    },
+    {
+      "path": "SlicerAutoUniform/TESTING.md",
+      "size_bytes": 6274,
+      "sha256": "fbc959283193521999d8685f5aba83c7714662d8f0ae0e704fbd140d799b1643"
+    },
+    {
+      "path": "SlicerAutoUniform/THIRD_PARTY_REVIEW.md",
+      "size_bytes": 5564,
+      "sha256": "6bbe19372c1bca5e6c7dfe7847480a26471e73e5eab0c4a3fc36170aa89edb68"
+    },
+    {
+      "path": "SlicerAutoUniform/USER_ACCEPTANCE.md",
+      "size_bytes": 4040,
+      "sha256": "e78f1bc5c78cc071f83261acbab1ad5eb62bfaf1060d1ee37e3129c8082e155c"
+    },
+    {
+      "path": "SlicerAutoUniform/VALIDATION.json",
+      "size_bytes": 1940,
+      "sha256": "0a1b46ded9061062cd5b4f501940b29c68b98879175219c31ea7510b82cc3807"
+    },
+    {
+      "path": "SlicerAutoUniform/launch_auto_uniform.sh",
+      "size_bytes": 544,
+      "sha256": "90de92d49b468d441d0c8f44947499a1c0db25e297c91824b6069440efdbdfcf"
+    },
+    {
+      "path": "SlicerAutoUniform/launch_rosales.sh",
+      "size_bytes": 151,
+      "sha256": "df220d2cd3ce5b3fdcab8764052500bc90613400a4e524955b85aea31bb0def0"
+    },
+    {
+      "path": "SlicerAutoUniform/regions_backend.json",
+      "size_bytes": 7299,
+      "sha256": "3db36f9923c8081e48f4c3569723b03ea85b2959ce129703ad5c5ff49fd0ddb6"
+    },
+    {
+      "path": "SlicerAutoUniform/release_kit/ACCEPTANCE_RECORD_TEMPLATE.json",
+      "size_bytes": 1149,
+      "sha256": "fa015ab6ca71d8e72aa89fee9ffbf938fba948510308cebf8c4ca3f6122b0070"
+    },
+    {
+      "path": "SlicerAutoUniform/release_kit/EVALUATOR_TEMPLATE.md",
+      "size_bytes": 1102,
+      "sha256": "aaf838af5815e667f8916b3d88d73b8064cebe8d5c3ca90f7be7f4a9ceaf2873"
+    },
+    {
+      "path": "SlicerAutoUniform/release_kit/PERMISSION_DRAFTS.md",
+      "size_bytes": 4873,
+      "sha256": "fa71c11630745345fccfbc328e14fce576b8d885b554cbe5ffb69fb0f66aaf62"
+    },
+    {
+      "path": "SlicerAutoUniform/release_kit/RELEASE_SEQUENCE.md",
+      "size_bytes": 1500,
+      "sha256": "8d82af0ba945b44e50baf5ba3e1034703b3f5bf784f3e2805136730433d3958f"
+    },
+    {
+      "path": "SlicerAutoUniform/release_kit/RESEARCHER_INVITATION_DRAFT.md",
+      "size_bytes": 1239,
+      "sha256": "655865608fbfbc6e07e15f81733236f37e7e32efb25320320e1c6eb172239aa1"
+    },
+    {
+      "path": "TESTING.md",
+      "size_bytes": 6274,
+      "sha256": "fbc959283193521999d8685f5aba83c7714662d8f0ae0e704fbd140d799b1643"
+    },
+    {
+      "path": "THIRD_PARTY_REVIEW.md",
+      "size_bytes": 5564,
+      "sha256": "6bbe19372c1bca5e6c7dfe7847480a26471e73e5eab0c4a3fc36170aa89edb68"
+    },
+    {
+      "path": "USER_ACCEPTANCE.md",
+      "size_bytes": 4040,
+      "sha256": "e78f1bc5c78cc071f83261acbab1ad5eb62bfaf1060d1ee37e3129c8082e155c"
+    },
+    {
+      "path": "VALIDATION.json",
+      "size_bytes": 1940,
+      "sha256": "0a1b46ded9061062cd5b4f501940b29c68b98879175219c31ea7510b82cc3807"
+    },
+    {
+      "path": "WORK_STATUS.json",
+      "size_bytes": 1940,
+      "sha256": "0a1b46ded9061062cd5b4f501940b29c68b98879175219c31ea7510b82cc3807"
+    },
+    {
+      "path": "install_fem.py",
+      "size_bytes": 1864,
+      "sha256": "d14231cfd2192936870f7d2f1c6b14e2cd819aa0ca52004c09a56b5e75087731"
+    },
+    {
+      "path": "install_grace.py",
+      "size_bytes": 2341,
+      "sha256": "d3da05989ad5ff7e4e43966f339d3eea2956695ceac64958063080c94949d7fd"
+    },
+    {
+      "path": "install_pipeline.py",
+      "size_bytes": 4616,
+      "sha256": "0168edc60113d333e6be5bdfff076f5fb07bc835351346ec4a1d7b21d9dfae00"
+    },
+    {
+      "path": "install_regions.py",
+      "size_bytes": 3157,
+      "sha256": "24b6478df5d8923084195d26e09fba67f3845bc93fce7591d6591082b9f1091b"
+    },
+    {
+      "path": "install_review.py",
+      "size_bytes": 1282,
+      "sha256": "4d47bebd99861c2afe163d02ea1412081ef5f3851f92b3f0bbc7ad7e2c26f3fb"
+    },
+    {
+      "path": "make_field_provenance.py",
+      "size_bytes": 4190,
+      "sha256": "52a37ce83e504ef9b67a0ea17d973e2f98d10fef3342e172c70696a0f6ebff26"
+    },
+    {
+      "path": "records/release_0251/backend_preservation.json",
+      "size_bytes": 3556,
+      "sha256": "74a7bdb440513e0faded7f7259b9ade50c29c013db4270059781407781f305b3"
+    },
+    {
+      "path": "records/release_0251/branding_scope.json",
+      "size_bytes": 224,
+      "sha256": "72e9a4df9f175eff128a8c639b72e07000a83373361b4c0108dddb8a113e4e3a"
+    },
+    {
+      "path": "records/release_0251/diagnostics.json",
+      "size_bytes": 364,
+      "sha256": "e901670aac9a7fc8972864f96521aa44fe8ff0c8a1fa8de5c404100d9d18bc39"
+    },
+    {
+      "path": "records/release_0251/distribution.json",
+      "size_bytes": 534,
+      "sha256": "d957eec0e1bec89059b71f4598a76d656b025c38c3d9a378439d70f6e81b0847"
+    },
+    {
+      "path": "records/release_0251/entropy_final_package.json",
+      "size_bytes": 331,
+      "sha256": "03a0f8a3641ade97b5366186720600a0d64e3913b1ecc96c54b26798fe409545"
+    },
+    {
+      "path": "records/release_0251/entropy_stress.json",
+      "size_bytes": 338,
+      "sha256": "b1e2e6766904c2cff934153f4505ba6aee6654016a8edaf68a129a89a3701c8e"
+    },
+    {
+      "path": "records/release_0251/extension_archive.json",
+      "size_bytes": 239,
+      "sha256": "3f12fca40e516d9c5d4efa784540f5de678506fa4e2e0d6fa873b791fc922df3"
+    },
+    {
+      "path": "records/release_0251/final_assembly.json",
+      "size_bytes": 502,
+      "sha256": "d6e1d3fd25c445054926a07c6a6808a99c26725d842ed172e88ae21398715139"
+    },
+    {
+      "path": "records/release_0251/formatting.json",
+      "size_bytes": 161,
+      "sha256": "6895e19440cfd30fc3b8343559a9d15ef7f4c55422b1ce4131093d57ba60ae0a"
+    },
+    {
+      "path": "records/release_0251/installed_runtime.json",
+      "size_bytes": 14231,
+      "sha256": "df69911b1effb9d688c65c35ce33dcfe2ebd84586bf499db36c218ae25588b92"
+    },
+    {
+      "path": "records/release_0251/installed_tests.log",
+      "size_bytes": 1508,
+      "sha256": "9ce54b36dd430b1e9e84e52e09d48a6a9b6f1bd37934a7c15c06c8731a71aac2"
+    },
+    {
+      "path": "records/release_0251/installed_tests.xml",
+      "size_bytes": 79093,
+      "sha256": "87b122114f6becd827d991dde656891b6a8bf0198901df4b40b2f19a6e59924f"
+    },
+    {
+      "path": "records/release_0251/lifecycle_synthetic.json",
+      "size_bytes": 1049,
+      "sha256": "01804e81d676e4d3b77755f0edb671689dd9124be8348fde5acabad7eb1e8baf"
+    },
+    {
+      "path": "records/release_0251/lifecycle_synthetic.log",
+      "size_bytes": 29462,
+      "sha256": "0f37dfc6d581264cf0aff3c3e398ccaa8c08c238e468c0e279d8da15e45380e1"
+    },
+    {
+      "path": "records/release_0251/output_equality.json",
+      "size_bytes": 4508,
+      "sha256": "13963a66db59ea2b3d95c89674d94c7af41a4fd174677c8f21af2fd889eadf63"
+    },
+    {
+      "path": "records/release_0251/portable_no_models.json",
+      "size_bytes": 273,
+      "sha256": "cbebdf464e2a2d15bb2c5a00985ba1e9c90c29446f79050c0b18b8f46ae32818"
+    },
+    {
+      "path": "records/release_0251/portable_tests.xml",
+      "size_bytes": 5099,
+      "sha256": "a97f19d08141b84288400e5cde066fb1c7e522f3a3c976182039238ac463fd4a"
+    },
+    {
+      "path": "records/release_0251/release_gate.json",
+      "size_bytes": 241,
+      "sha256": "7602d13ec4ff44e2dba5981498ee4fab83f4d3914e9954e7e5e5e43f0df314a3"
+    },
+    {
+      "path": "records/release_0251/saved_ON00400.json",
+      "size_bytes": 753,
+      "sha256": "122c07ec987322081e6b68136dec99eeb87fe9a4f4c3c36600300945ef32aacb"
+    },
+    {
+      "path": "records/release_0251/saved_ON00400.log",
+      "size_bytes": 25840,
+      "sha256": "7265ff508cb3f85d731484a06f97ddd10d1b52a8eddba708b4b19e46419516d6"
+    },
+    {
+      "path": "records/release_0251/saved_ON01016.json",
+      "size_bytes": 741,
+      "sha256": "8204e51fa8ff227118dcab20852473cbe3147e88c0670b5410cf73a2cbe73257"
+    },
+    {
+      "path": "records/release_0251/saved_ON01016.log",
+      "size_bytes": 19882,
+      "sha256": "fb80fc7d534f1affd74388efcda95cbf11b2a07311dbda89613703a039e4ad2a"
+    },
+    {
+      "path": "records/release_0251/site_validation.json",
+      "size_bytes": 749,
+      "sha256": "e0a89330e9fc301a1321029912ced8bb272dccbdba5c78566f9de0dd12047328"
+    },
+    {
+      "path": "records/release_0251/slicer_GRACE_real.json",
+      "size_bytes": 633,
+      "sha256": "757b6d3d5ca7d3b68f2dfe933ee5997d261cf7211f65c4222aeae1b71174ec7f"
+    },
+    {
+      "path": "records/release_0251/slicer_GRACE_real.log",
+      "size_bytes": 7287,
+      "sha256": "8a6c9a5e4c7c7295690862a4f3ec472ed4080256f5d97d0605ae663d56a3f61a"
+    },
+    {
+      "path": "records/release_0251/slicer_preview.json",
+      "size_bytes": 936,
+      "sha256": "f2631fba57a51bf12788cd7d8dac107f5d59bd9c13d6b472fc9e9718cc6d1da4"
+    },
+    {
+      "path": "records/release_0251/slicer_preview.log",
+      "size_bytes": 12787,
+      "sha256": "09de930ddfa2ebf675b293092d77eea0a9e8cf602f931089829d7519b59337b6"
+    },
+    {
+      "path": "records/release_0251/slicer_research.json",
+      "size_bytes": 859,
+      "sha256": "2577703488635aded087178a086c751172cfe879bd41e97f94b43de30bdeeb7a"
+    },
+    {
+      "path": "records/release_0251/slicer_research.log",
+      "size_bytes": 23026,
+      "sha256": "766f64f26942bfd26ffc363edc23891b051a0ea5f8992929da2386f08fed089f"
+    },
+    {
+      "path": "records/release_0251/slicer_synthetic.json",
+      "size_bytes": 969,
+      "sha256": "f7c006ca09c475f59597d973dce7eb4b4c5f1667fcafaa680505ae2a18711d88"
+    },
+    {
+      "path": "records/release_0251/slicer_synthetic.log",
+      "size_bytes": 34719,
+      "sha256": "83d42121ff12e7b8ce2a709bb7381f1ca045f1e17c596ee1fe2c22486e06820d"
+    },
+    {
+      "path": "records/release_0251/source_tests.log",
+      "size_bytes": 1508,
+      "sha256": "8e3061b419881b2b0e77cacf30b6500cafd6fcb00d6af3e6f8eb01115421f1be"
+    },
+    {
+      "path": "records/release_0251/source_tests.xml",
+      "size_bytes": 79093,
+      "sha256": "49f6e129f2937775356dd3f172f22e4042f8fc27fdc35a4d3739dafd7d4eeddd"
+    },
+    {
+      "path": "records/release_0251/startup.json",
+      "size_bytes": 319,
+      "sha256": "d5cdb3939163f1716cca95ab011a5e14fb320c257ae7da69bdd2c392efe4c2cd"
+    },
+    {
+      "path": "records/release_0251/synthetic_GRACE.json",
+      "size_bytes": 634,
+      "sha256": "c28771183847d63eaa1f1f3096bee760d78e9ea83eb34e68dddbf78d176e8c00"
+    },
+    {
+      "path": "records/release_0251/synthetic_GRACE.log",
+      "size_bytes": 6134,
+      "sha256": "98a8b4f37e5a7266a8efe75df1e07ef061b190b9e53f3c0fae0c848075d566e6"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/DEPENDENCY_LICENSE_INVENTORY.json",
+      "size_bytes": 107640,
+      "sha256": "e052d36879db453be4898e071f5acee55d1825ed6cc9c5246e3f125058328de5"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/fastsurfer_weights_record.json",
+      "size_bytes": 6480,
+      "sha256": "c96d6d29a6450cb692127189f8c6630c0ba5c9b78e19fc059a61dbbb1ff8f130"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/forknet_current_metadata.json",
+      "size_bytes": 5056,
+      "sha256": "175baefb5f46157c5b25988650ad6db4ef895cd4fe71619d27ee27d29bde28aa"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/forknet_pinned_tree.json",
+      "size_bytes": 5963,
+      "sha256": "004867e77f02e968d0206c1ddc26834141de7b2732e1289fbb570e8c787ad0c6"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/grace_current_model_license.txt",
+      "size_bytes": 2387,
+      "sha256": "e5bfed49fabe8f61f95d3bb177d1648b11f5466dde1b3cf969c3f629448350bf"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/hd_bet_adapter_metadata.json",
+      "size_bytes": 9660,
+      "sha256": "398381145039bf18e7fbca991c8f737d2926ae4d322544a4034acafb536e4440"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/hd_bet_exact_wheel_license.json",
+      "size_bytes": 11968,
+      "sha256": "15efa0cf73523e389044666eb5776c1330f91853b4f9bd780ff7c94858a60413"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/hd_bet_weights_record.json",
+      "size_bytes": 6067,
+      "sha256": "aabccab03ea14f0b307c1fb5ad1df6ba855a2e599511cc6c17e330601de90a8e"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/lst_models_release.json",
+      "size_bytes": 5412,
+      "sha256": "de7f7838353016d2ad8aaf3b062986659d12b051be5c048dd18bb75d68a193eb"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/lst_pinned_license.txt",
+      "size_bytes": 1072,
+      "sha256": "9e2b4bc3ab0b2b27b258d9fbdbe77869404a280b86ab2ae01284d86a3e20f903"
+    },
+    {
+      "path": "records/release_0251/third_party_sources/sources.json",
+      "size_bytes": 2375,
+      "sha256": "ef793410200645f3b6a4c756927263a3a1893346517920b0bb460f022898801e"
+    },
+    {
+      "path": "records/release_0251/usability.json",
+      "size_bytes": 838,
+      "sha256": "ea4e171422a3b47240dae31b9de7ca31ba1fac73984d06b99986bd641ca984ed"
+    },
+    {
+      "path": "records/release_0251/usability.log",
+      "size_bytes": 29342,
+      "sha256": "664a61df5a92e5eaaff6d2738914adc8254b35509df120355a81bcd13b4f46ca"
+    },
+    {
+      "path": "records/release_0251/view_only_runtime.json",
+      "size_bytes": 302,
+      "sha256": "c7a1266ac9dd7056249ee2e830b2aced95f37a93e77ecfc84cee35be8ddae29b"
+    },
+    {
+      "path": "records/release_0251/worker_chain.log",
+      "size_bytes": 99,
+      "sha256": "385cef900df3da0f3a83cf6470a51e3bbaad34bb809a696b7d168767df3da372"
+    },
+    {
+      "path": "records/repository_setup_20261109/application_preservation.json",
+      "size_bytes": 201,
+      "sha256": "3098348ccdde56612d4aa4f2ff8d2c2e7baa7e5cdda80cf8cda2858619681b3d"
+    },
+    {
+      "path": "records/repository_setup_20261109/checks.json",
+      "size_bytes": 1983,
+      "sha256": "c6c931fd62b6f8bfc5dad86d07c2c532d9db360250c43456321f97148c539bc3"
+    },
+    {
+      "path": "records/repository_setup_20261109/import_provenance.json",
+      "size_bytes": 718,
+      "sha256": "df74720a06cbadedafa5a0a0e3b755ee9b99140ce3da7c87ccf34d4559b13a48"
+    },
+    {
+      "path": "records/repository_setup_20261109/imported_archive_contents.sha256",
+      "size_bytes": 87623,
+      "sha256": "35b607bbed9ce8c02a16bc8044fb4603028e8ea84150a6132cf01980d9e610c3"
+    },
+    {
+      "path": "records/repository_setup_20261109/installed-runtime.json",
+      "size_bytes": 14203,
+      "sha256": "a2b183c99fd793b91da0f5a2d04107406fde06750ae651edd130ffe2c4eefbbf"
+    },
+    {
+      "path": "records/repository_setup_20261109/installed_tests.xml",
+      "size_bytes": 79783,
+      "sha256": "9f2401ff5ddeff1b6cc9764432f2fd2a66a3b2336167e6f035c73be862886135"
+    },
+    {
+      "path": "records/repository_setup_20261109/portable-local.xml",
+      "size_bytes": 5099,
+      "sha256": "01e9576ab8993da4f13406652a13453aa3bcd0949cc51775e0cf85bf7f7da621"
+    },
+    {
+      "path": "records/repository_setup_20261109/windows_user_report.json",
+      "size_bytes": 965,
+      "sha256": "3fc0a901fdd7a7c989ba6f3516932ce831c58984a3b338b0c6c39d8bf1575a1c"
+    },
+    {
+      "path": "reference_annotation_template.json",
+      "size_bytes": 515,
+      "sha256": "68264fde1dcbd74d9153410837ad8d3d664ad7906182d1240f7a39e0919a600c"
+    },
+    {
+      "path": "regions_backend.json",
+      "size_bytes": 7299,
+      "sha256": "3db36f9923c8081e48f4c3569723b03ea85b2959ce129703ad5c5ff49fd0ddb6"
+    },
+    {
+      "path": "release_kit/ACCEPTANCE_RECORD_TEMPLATE.json",
+      "size_bytes": 1149,
+      "sha256": "fa015ab6ca71d8e72aa89fee9ffbf938fba948510308cebf8c4ca3f6122b0070"
+    },
+    {
+      "path": "release_kit/EVALUATOR_TEMPLATE.md",
+      "size_bytes": 1102,
+      "sha256": "aaf838af5815e667f8916b3d88d73b8064cebe8d5c3ca90f7be7f4a9ceaf2873"
+    },
+    {
+      "path": "release_kit/PERMISSION_DRAFTS.md",
+      "size_bytes": 4873,
+      "sha256": "fa71c11630745345fccfbc328e14fce576b8d885b554cbe5ffb69fb0f66aaf62"
+    },
+    {
+      "path": "release_kit/RELEASE_SEQUENCE.md",
+      "size_bytes": 1500,
+      "sha256": "8d82af0ba945b44e50baf5ba3e1034703b3f5bf784f3e2805136730433d3958f"
+    },
+    {
+      "path": "release_kit/RESEARCHER_INVITATION_DRAFT.md",
+      "size_bytes": 1239,
+      "sha256": "655865608fbfbc6e07e15f81733236f37e7e32efb25320320e1c6eb172239aa1"
+    },
+    {
+      "path": "requirements_regions.lock",
+      "size_bytes": 1057,
+      "sha256": "6a18b5acac71e9645477bf159f5b52d4b3e4c7d29862f2f3db0524e0f1614ac8"
+    },
+    {
+      "path": "requirements_runtime.lock",
+      "size_bytes": 1222,
+      "sha256": "ac2f92288b669f1f4d77d572a6105244bcb961335128e88109394fb8bdb57984"
+    },
+    {
+      "path": "requirements_test.lock",
+      "size_bytes": 264,
+      "sha256": "0ca19886f88a42bc8f630aa2e89fbec401b0a1d23c7070cd6b408ae8cd95aca3"
+    },
+    {
+      "path": "ruff.toml",
+      "size_bytes": 93,
+      "sha256": "c42094342f3df1ecc42136d43e0daeaeafaa1a9bcb1f686f30feec216b60c8be"
+    },
+    {
+      "path": "scripts/Slicer_Inference_Panel.py",
+      "size_bytes": 11704,
+      "sha256": "ebccbc73726834acc95f6710be7ae405aacd39e87665b0a9b6d232db11cacddd"
+    },
+    {
+      "path": "scripts/Slicer_Pipeline_Panel.py",
+      "size_bytes": 22308,
+      "sha256": "54be226dbaf01b6882d0cc2d7cd6ebeec4e9a76ccf832c0c6ab18a7498aaa891"
+    },
+    {
+      "path": "scripts/Slicer_Regions_Panel.py",
+      "size_bytes": 373,
+      "sha256": "6b7592a719ada18c39b8b0e2cce052fec49450cd7999f8db85d1d16bbc893166"
+    },
+    {
+      "path": "scripts/check_anatomy_review.cjs",
+      "size_bytes": 5241,
+      "sha256": "b345f025999f07912527204ed35137ff5d56b1826ecbf4cd938d9777768dc387"
+    },
+    {
+      "path": "scripts/check_author_examples.py",
+      "size_bytes": 6217,
+      "sha256": "7303c4fe1a8d9e3ce90c75b08e9a74a6e5dbec0c893f2e7dff304c05578f5c71"
+    },
+    {
+      "path": "scripts/check_desktop_diagnostics.py",
+      "size_bytes": 4986,
+      "sha256": "26efbea0f089fa624321abcf4257a1c10c0e0d52af00fadfab450bd09a9bc8a8"
+    },
+    {
+      "path": "scripts/check_desktop_distribution.py",
+      "size_bytes": 5546,
+      "sha256": "c40a9d344d4e966b9e8c215f030f7c4f894e7ca9fbe7f1acd4ec575a68dfaef6"
+    },
+    {
+      "path": "scripts/check_desktop_startup.py",
+      "size_bytes": 4442,
+      "sha256": "280ba0eb9ef5416c9229b4721c416f75a2e380446ff37323e08b6d1cc704e340"
+    },
+    {
+      "path": "scripts/check_entropy_reference.py",
+      "size_bytes": 4028,
+      "sha256": "d2f7d76325ed945952b29510501dc1f25c29c7e7b721194ddc3ac61aee817ad2"
+    },
+    {
+      "path": "scripts/check_fem_slab.py",
+      "size_bytes": 889,
+      "sha256": "37b319882cc3142aa26b62456d9e20b1cf9b93307d8bbf99210ccaadc93440f2"
+    },
+    {
+      "path": "scripts/check_installed_release.py",
+      "size_bytes": 3331,
+      "sha256": "0567ef93e1b093c3294232c2f1c7825418cc6cd812b615b0c5c225b1ab19d638"
+    },
+    {
+      "path": "scripts/check_pipeline_panel.py",
+      "size_bytes": 7144,
+      "sha256": "10bb58f2633ca2f5d57cf113259d91074d5bbef063225535903ece1b59243e33"
+    },
+    {
+      "path": "scripts/check_pipeline_scene.py",
+      "size_bytes": 3830,
+      "sha256": "a14c3dcb6c063ac1971348770a60707be817ea35e66306249735e5dc55d8e662"
+    },
+    {
+      "path": "scripts/check_regional_scene.py",
+      "size_bytes": 5201,
+      "sha256": "7b9d231211077b7a5cc909719af3649d5ce3e0d4beab9f34bafe6b9dd9db0d21"
+    },
+    {
+      "path": "scripts/check_release_gate.py",
+      "size_bytes": 1581,
+      "sha256": "edbf911ce441f41c4828381001507cf9790ba5edb480eb8f3c9736bbdef94156"
+    },
+    {
+      "path": "scripts/check_release_preservation.py",
+      "size_bytes": 3809,
+      "sha256": "bbaa65271fd0a6bf75e1ec455cb09d1f06f65a640be1a9d79d1fe5d698fba933"
+    },
+    {
+      "path": "scripts/check_slicer_desktop.py",
+      "size_bytes": 10108,
+      "sha256": "4f6e5c790204efb6f62cc9ececb2063c65fddf67f0702295d0c99848aa270b4e"
+    },
+    {
+      "path": "scripts/check_slicer_discovery.py",
+      "size_bytes": 1060,
+      "sha256": "3c9edc9dac1584c153dd7f05f583a90aef3f936c35162d807b7a2b6e0cb21a54"
+    },
+    {
+      "path": "scripts/check_slicer_grace.py",
+      "size_bytes": 3502,
+      "sha256": "bb3b1de4646c90f2b70dbe6ee1ea1c74a318d976c3d3fed631518d73896a4ca5"
+    },
+    {
+      "path": "scripts/check_slicer_lifecycle.py",
+      "size_bytes": 14504,
+      "sha256": "109b7a0103454f45f2f3639279eeaa4b11bba59ad79fca782dc21e9290d7341f"
+    },
+    {
+      "path": "scripts/check_slicer_preview.py",
+      "size_bytes": 9050,
+      "sha256": "064dae45800d4a63b082aa807095e04d2603bc64e06214b97dd98c73194c69f0"
+    },
+    {
+      "path": "scripts/check_slicer_research.py",
+      "size_bytes": 9680,
+      "sha256": "8df18974a8c13c8d950ecb9b6d1f511a8583a46fb38de84efc91658282c7cb75"
+    },
+    {
+      "path": "scripts/check_slicer_saved_case.py",
+      "size_bytes": 4056,
+      "sha256": "88e3977a1fa4b64b2d383d012e19d3a16fbffc4c9104e3b2776112e10d4a7429"
+    },
+    {
+      "path": "scripts/check_slicer_usability.py",
+      "size_bytes": 8456,
+      "sha256": "f32173a151551cbc7b4d176f5b4f5257d0d94361fbbc30ecc394825b0cff2f87"
+    },
+    {
+      "path": "scripts/collect_license_inventory.py",
+      "size_bytes": 6135,
+      "sha256": "1a2277fbb17a5827c319f2624dea85a108cc17183c5ca503297e3821f2a6ed45"
+    },
+    {
+      "path": "scripts/compare_fem_native.py",
+      "size_bytes": 4118,
+      "sha256": "48b281f116c3135fe60ad9ce450afbcf471b4341a8e2b5ee67306dfc673dbe53"
+    },
+    {
+      "path": "scripts/compare_performance_outputs.py",
+      "size_bytes": 3693,
+      "sha256": "04f105dd869297a6451ab35027897228e245c7bf3ce6497fd863f3f0eb098108"
+    },
+    {
+      "path": "scripts/fetch_slicer_for_checks.py",
+      "size_bytes": 2263,
+      "sha256": "6c0cb522390d1b5908889e8688a811a94ea967b27d1b6768e81f358cb0c925c6"
+    },
+    {
+      "path": "scripts/finalize_0150.py",
+      "size_bytes": 14474,
+      "sha256": "21107559e66765471c9f6a5b0e767003be64ab0173427126bba94dfce63acb14"
+    },
+    {
+      "path": "scripts/finalize_0160.py",
+      "size_bytes": 24308,
+      "sha256": "13ff0c1b19913c4ee35873cb5aa0ce2e6b802d6fbc2c8e69e547e23881fc3b16"
+    },
+    {
+      "path": "scripts/finish_case.py",
+      "size_bytes": 3655,
+      "sha256": "33ae786ec9326ed60a6d4ec56dde83b61bdca5218abcb38a9183577ff1e90dba"
+    },
+    {
+      "path": "scripts/format_owned_python.py",
+      "size_bytes": 1979,
+      "sha256": "3090c97f7eb45ae089f507aea6c3338c6ac3c981f084b6be8a4c6a648fdba4db"
+    },
+    {
+      "path": "scripts/make_validation_fixtures.py",
+      "size_bytes": 3120,
+      "sha256": "7e27627c7505ea15e9caa0ee7553414dd5f64799b5935a0496a2913dbaa62332"
+    },
+    {
+      "path": "scripts/package_desktop.py",
+      "size_bytes": 5375,
+      "sha256": "97395d9ab15a095957613f7ec68132d5837348a3f8a252f3b16f396513aa6406"
+    },
+    {
+      "path": "scripts/package_release.py",
+      "size_bytes": 7375,
+      "sha256": "023706684eb30ea4c034b1e3c6d5468ea3fa8c25f533e1ba32a583d330851fb2"
+    },
+    {
+      "path": "scripts/preview_regions.py",
+      "size_bytes": 4743,
+      "sha256": "27c6665bfb97ca7a3765538b5c009bc6cc36830554a4e4afa8c244e5f95617bc"
+    },
+    {
+      "path": "scripts/render_all_label_review.py",
+      "size_bytes": 4691,
+      "sha256": "a671e20fef37f1648718b820b2f7354a5791b76764933e43aba550e7b0acda3e"
+    },
+    {
+      "path": "scripts/render_native_mask_comparison.py",
+      "size_bytes": 3898,
+      "sha256": "bc36850c28a3dc3b2713faf21cd95454be740855c66aef576d7705057a29b223"
+    },
+    {
+      "path": "scripts/render_pipeline_qc.py",
+      "size_bytes": 4327,
+      "sha256": "60501abb7c5c3af908142f190481e0c85de373a2e3a4d465e706f7d59fc3bed3"
+    },
+    {
+      "path": "scripts/run_slicer_validation.py",
+      "size_bytes": 6029,
+      "sha256": "25f0786daf51c0a39bc1b6ec365d46bc183e2d87177a800b87f065f3dbf9e891"
+    },
+    {
+      "path": "scripts/slice_gallery.py",
+      "size_bytes": 7325,
+      "sha256": "9ec38dba755f694f21138714fa2c582e90758206c52b0ecf7ab2a629941c02bd"
+    },
+    {
+      "path": "scripts/test_slicer_inference_panel.py",
+      "size_bytes": 4014,
+      "sha256": "18d4799d5697a0f8df9acd982cd5ef16b511511b7c1b8363d540dae9ed0fa477"
+    },
+    {
+      "path": "scripts/verify_anatomy_release.py",
+      "size_bytes": 9689,
+      "sha256": "0a32d11e142fd6c8aae00b8723c018d4eb2e5e600af6196e07bd2001d710c486"
+    },
+    {
+      "path": "scripts/verify_native_scene.py",
+      "size_bytes": 6705,
+      "sha256": "c4341e2b8621c75784be2eca10f41e19100c7f4369fea86a5c78db697b62507f"
+    },
+    {
+      "path": "software/LICENSE",
+      "size_bytes": 1074,
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "software/README.md",
+      "size_bytes": 403,
+      "sha256": "b77e955ea956d8bd3df4d8b7077d8d362fed5b006072cd30c1d932ef35a210af"
+    },
+    {
+      "path": "software/pyproject.toml",
+      "size_bytes": 1140,
+      "sha256": "e5c645145b9fa56d6fe103367f9bcef32be97cfd90b09e11201c3ad17179ac48"
+    },
+    {
+      "path": "software/requirements.txt",
+      "size_bytes": 61,
+      "sha256": "f480280fc61b25aec5cea810aaf932da6fbb731c477926af66f360921f8bde44"
+    },
+    {
+      "path": "software/tests/anatomy_case_factory.py",
+      "size_bytes": 4071,
+      "sha256": "db16c3579be8f5a6778d7caf1256719e0bc8dbda25554e56e0132ba980e7e313"
+    },
+    {
+      "path": "software/tests/grace_case_factory.py",
+      "size_bytes": 1997,
+      "sha256": "af201dd30afdb61b4d69253ebd468e359cd40487375cb9dd078f150fc3cc03cb"
+    },
+    {
+      "path": "software/tests/test_all_labels.py",
+      "size_bytes": 18226,
+      "sha256": "b068131fbab9c2ffdc36cc435ec4b7000cc6e624bd3514b4330edf7e234344e5"
+    },
+    {
+      "path": "software/tests/test_anatomy.py",
+      "size_bytes": 22664,
+      "sha256": "ddaed6280a03d2085e8da153542b9a14350baa00f0296d388ef7c20581c10a69"
+    },
+    {
+      "path": "software/tests/test_desktop.py",
+      "size_bytes": 13034,
+      "sha256": "9e2616553f4de41f2cc0dc332af393b88e6c8e002bc539e2d1538ec467b08262"
+    },
+    {
+      "path": "software/tests/test_desktop_experience.py",
+      "size_bytes": 7054,
+      "sha256": "e31be70bcb48e40b1487f33362c7af7aa0bbe59c1f30a97b4bf7c874ab3611a4"
+    },
+    {
+      "path": "software/tests/test_desktop_maintenance.py",
+      "size_bytes": 6088,
+      "sha256": "bf8e43df2a51c0f599332affd914544abc1b2f672e048d28e79bfcf0636c6b34"
+    },
+    {
+      "path": "software/tests/test_desktop_worker_chain.py",
+      "size_bytes": 6625,
+      "sha256": "32b27d3699cdb02b8b243d69485469d8ea5db0dcb2345461a23844231ed3ca4a"
+    },
+    {
+      "path": "software/tests/test_evaluation.py",
+      "size_bytes": 11658,
+      "sha256": "6692a60b06ed3122cf475ad551a612b18657785a57b392df1a0128e7ae448f70"
+    },
+    {
+      "path": "software/tests/test_fem.py",
+      "size_bytes": 22384,
+      "sha256": "cf24d4dccd8cdbcbc1fd5ff7a11b27947f02bd6d455f78f5e2ff0373d348276d"
+    },
+    {
+      "path": "software/tests/test_grace_desktop.py",
+      "size_bytes": 3374,
+      "sha256": "a6bd81e5d476fea14c0d312aea879e82b8a3e20081aecb6a75e03d8035744e38"
+    },
+    {
+      "path": "software/tests/test_inference.py",
+      "size_bytes": 21980,
+      "sha256": "f979052d93d9bc2df1adb70ea2ee408095a09c6c9cf3a0ccff78da36bec42059"
+    },
+    {
+      "path": "software/tests/test_performance.py",
+      "size_bytes": 5853,
+      "sha256": "3e8143d804c46c8d3771c97c65a6e1ee183c3a1a8bfdd3015727ee75a90f57cc"
+    },
+    {
+      "path": "software/tests/test_pipeline.py",
+      "size_bytes": 12800,
+      "sha256": "8d126221c26c0bcbed5ad36cf0cb306d6475318eb621c0e2fb57512cacef3292"
+    },
+    {
+      "path": "software/tests/test_provenance_helper.py",
+      "size_bytes": 2945,
+      "sha256": "f2077fe8db0203fa2bbf081a5777a01d886fd7e75d69d5119840d7497d607d76"
+    },
+    {
+      "path": "software/tests/test_reference_native.py",
+      "size_bytes": 8446,
+      "sha256": "75848746afc34bb8b646576bd0c7a70e198efa1d697caa3c96ec8856af3f03ac"
+    },
+    {
+      "path": "software/tests/test_regions.py",
+      "size_bytes": 29843,
+      "sha256": "611dc18e8040140d7acddf8a161c7da3f3f8dd57ab71e714798e8bcd9584470c"
+    },
+    {
+      "path": "software/tests/test_release_assembly.py",
+      "size_bytes": 1399,
+      "sha256": "9b6e19e614c1739b2198cf4005a59de61ad1f8306f23c6b458f9f6eada503444"
+    },
+    {
+      "path": "software/tests/test_research.py",
+      "size_bytes": 17799,
+      "sha256": "a4a20a1770b356687bad077a19f8678e20f9deeef94e9aee4e85d965ff939aca"
+    },
+    {
+      "path": "software/tests/test_resources_diagnostics.py",
+      "size_bytes": 5948,
+      "sha256": "d4bfc1d195cb779bec0a50d2ea6edbf73c992f38cb091d78b5cd31d1c67c443f"
+    },
+    {
+      "path": "software/tests/test_review_integrity.py",
+      "size_bytes": 19481,
+      "sha256": "2fb4c2d2eab170ee10aaf7d94ffbb19f39b6a866dc962045d98013aa1d402c29"
+    },
+    {
+      "path": "software/tests/test_review_support.py",
+      "size_bytes": 11097,
+      "sha256": "7d34866f8c7a8fa64f2ef9a4b2b8f6a1c70327ba7d29950b23c24bb5b9a0dcc1"
+    },
+    {
+      "path": "software/tests/test_scene_geometry.py",
+      "size_bytes": 2984,
+      "sha256": "a68302876a1ced724120a31f3bad2c1575af210950bfb3728fb488e0b0da4bac"
+    },
+    {
+      "path": "software/tests/test_spatial_cache.py",
+      "size_bytes": 5473,
+      "sha256": "7ded4964f6522e2a6647d48b4200d545541a25528ec07d0aeaf6008a4857cf4c"
+    },
+    {
+      "path": "software/tests/test_workbench.py",
+      "size_bytes": 13567,
+      "sha256": "893fe6fbc45a3bafa94cbbc2bda2253d7d72500f6ea41b998044f545830b4684"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/AUTO_UNIFORM_LICENSE.txt",
+      "size_bytes": 1074,
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/FASTSURFER_LICENSE.txt",
+      "size_bytes": 10141,
+      "sha256": "cc4d4de0920b0d3912203b5d9aa76728ac4a11087f55da9ea00576db7d1e34e2"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/GRACE_MODEL_LICENSE.txt",
+      "size_bytes": 2387,
+      "sha256": "e5bfed49fabe8f61f95d3bb177d1648b11f5466dde1b3cf969c3f629448350bf"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/__init__.py",
+      "size_bytes": 34,
+      "sha256": "6728002245fa35b8da83573359d41afb23fe18cd66044ffdb2cdb55e1fff2457"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/__main__.py",
+      "size_bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/_version.py",
+      "size_bytes": 107,
+      "sha256": "6086583f0d6d96294373c691c66499bc8ee1950c234de7c3b3522e6528c8e4db"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/all_label_evidence.py",
+      "size_bytes": 6267,
+      "sha256": "3eabe7bdb857058fef0f90a6ef785b3cefde6f85b389aa1bb7d82ce7562631ef"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/all_label_workflow.py",
+      "size_bytes": 24440,
+      "sha256": "d82f5d82d2415fae6775d75d82ff635939cf4c30db6ae628720654f98e73408c"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/all_labels.py",
+      "size_bytes": 19355,
+      "sha256": "da38c0d07e2768a85aa7bc20268baef6cff2a68fab85ada78fe64a97faadfc7b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/anatomy.py",
+      "size_bytes": 19372,
+      "sha256": "f5518c6e931789ff9126067013850a3bc62eb29c1c25d5881b87a01880db7363"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/anatomy_review.py",
+      "size_bytes": 28025,
+      "sha256": "210eda29424e2f42ae469777b026c4199f8017182b30ee8eaf3a47ca181ca9d6"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/anatomy_workflow.py",
+      "size_bytes": 34607,
+      "sha256": "9ec772ad5bd1d109e49492b14a6ca054e940208275355d8e82cadd0f1bb31a1b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/build.py",
+      "size_bytes": 17792,
+      "sha256": "b084cf562ae595e4f9aa869c4d37802a26f53250b90a4fe6153341cd2bd8f800"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/cli.py",
+      "size_bytes": 29116,
+      "sha256": "03e705932993c2b570689cc736de8ea5deeac12a425254c93e88aa22e2b7684c"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/core.py",
+      "size_bytes": 17067,
+      "sha256": "1d3ccfdf146c9a68c19cd006414b58591407e6a11974c37d151175459ceea1ed"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/desktop_api.py",
+      "size_bytes": 17082,
+      "sha256": "93631b404cec37f0427409a20c8ab9fc20500b5b5e1c460ac7f69bfa5c0e08b6"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/desktop_experience.py",
+      "size_bytes": 18204,
+      "sha256": "733084c48af15549f602aee3ef76021c01b0bc8a9e2abc45360df3b7a29b8241"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/desktop_workflow.py",
+      "size_bytes": 25052,
+      "sha256": "4560db5960b1ea3c6577c66e94bbc4885d9a78e545296431c294bed7088389a9"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/evaluation.py",
+      "size_bytes": 30105,
+      "sha256": "4f48fd7d29a22352e88312d300064b115be38a7d7e3376921b532668203309bc"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/evaluation_slicer.py",
+      "size_bytes": 16406,
+      "sha256": "9ebca14c320a5fbbf8c65e2195f2bcb5672a49b5130d606977942254eac53710"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/evaluation_visual.py",
+      "size_bytes": 5736,
+      "sha256": "44c38331ed06e6f2839f0ef00cbe1bf8a326565e7aaf4a65621426881b31a1ca"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/export.py",
+      "size_bytes": 4663,
+      "sha256": "a66545d29dedf14a393b2b8430681e4ab99b6f838ed18edc8146192641d6c059"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_backend.json",
+      "size_bytes": 685,
+      "sha256": "a9d76c8a87baf8f5fe8fe8bbfd64445663841c8bae552bce5218f7772728e7d5"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_backend.py",
+      "size_bytes": 3359,
+      "sha256": "e056cc86c156e0fc3956be9615d1021c27e9d208767b71f0d916fb91eda28da5"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_benchmark.py",
+      "size_bytes": 3595,
+      "sha256": "35704390358908d0b9f6f03f95d650f16cd8664b614c9fb8dbd0d4e2f4b3aaef"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_domain.py",
+      "size_bytes": 12339,
+      "sha256": "c70edcbaebe16781e21798adc72a74ea69ee56784ddd0e6b15ca4d22e50337b4"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_exports.py",
+      "size_bytes": 12226,
+      "sha256": "7bb001f13e841e046961c46d0af6b952bd4aba0c5613c749556c184b04758c36"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_import.py",
+      "size_bytes": 4114,
+      "sha256": "09cb911d15455bc6c134e3ef891aa6abb17f4c3c4783250674fe7f13045d671b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_materials.json",
+      "size_bytes": 5465,
+      "sha256": "56aca3a0f43ae797d2a45d1e6ba4cf639eec510a356599f2ee9be9046a62af8a"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_materials.py",
+      "size_bytes": 5687,
+      "sha256": "9e4ac857a3d38289f5376aa527cf215be4deb12722296799b483e357e7c3938a"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_mesh.py",
+      "size_bytes": 10234,
+      "sha256": "7502ce5ae00563410cf1e2c1b8f8244f9192cc9c9d4832b0865abfbe9df008e9"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_portable.py",
+      "size_bytes": 6860,
+      "sha256": "3d982f78ba0aa21c60cb1fa54c1142368aeb18b109d8a0ecdd473fdabf5990ea"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_solver.py",
+      "size_bytes": 11295,
+      "sha256": "4222dcb197a18c36b75df3cb9b9e5c21cd5d0217806b6230c791a12a2fed5cc1"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_visual.py",
+      "size_bytes": 4319,
+      "sha256": "5bb0874fb55988650936e38c6bafdab106077a8e98bc0f8093025496bb5ecf79"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/fem_workflow.py",
+      "size_bytes": 14514,
+      "sha256": "ff4e450b9f6a3b970caf6e2307cddd0b64cfa5121e50d2251abd7439cb26647a"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/forknet.py",
+      "size_bytes": 8024,
+      "sha256": "eac16485ce9b8dbac5b631a50ef7b5a327136d117e2afe510fd99a4cabfc47ce"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/forknet15_labels.json",
+      "size_bytes": 3188,
+      "sha256": "60c6014949642c232629b921f70f1d7ce7d212ca3dcc1d58442bca795d3c9ed0"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/forknet_graph.py",
+      "size_bytes": 13087,
+      "sha256": "6ef0a64a6905f421d89546c1da2eb293b3f0f5388cb851e727e55f73df7cb2ca"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/forknet_registry.json",
+      "size_bytes": 3978,
+      "sha256": "6fc757cd6606fe5532d763b10c863afea7ff9cb9e8214a1f55f8883010105c18"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/forknet_scores.py",
+      "size_bytes": 9898,
+      "sha256": "afe21a3f7ab194654e3d713e12699dcaa1f0c972333122533916cdc57b627338"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/generate_uniform_worker.py",
+      "size_bytes": 832,
+      "sha256": "7e11ea5aa077f851158d7bfea9aa2ca7ccdeca7f81316333e05cd7f120e52e83"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/grace11_labels.json",
+      "size_bytes": 1979,
+      "sha256": "8a7ce18b785e5cb71ba0d22b7296fce4bef9c390f2d94d7ab1bbf081fc213fc2"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/grace_desktop.py",
+      "size_bytes": 4851,
+      "sha256": "c72890b6648f132c00de403324a04f1503bb622637d04631a6af7bcb53e0a5e3"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/grace_research.py",
+      "size_bytes": 1003,
+      "sha256": "16732e79f41b9e9ec75c1247c8761644d370868eefc2446aea917b6c2d027de5"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/grid.py",
+      "size_bytes": 4462,
+      "sha256": "4ec6a96a8cbc2820129879b1a52044546b80f7ed7ec30d61f33c3054d939281a"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/harmonize.py",
+      "size_bytes": 3816,
+      "sha256": "e9860dcca15dfdbe1e8d4b2efe2c1b9b519fe3bd309d7363c2a757b4b5b6f7ea"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/hd_bet_registry.json",
+      "size_bytes": 1353,
+      "sha256": "4e740f2d3fc377da989c8c772d7c1ca7cb4528256f74d0d9adab94507cab8e07"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/inference.py",
+      "size_bytes": 8077,
+      "sha256": "6076b797ce472b8d94004b196196c07be30bd43694329dfa5950c72b916000f5"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/intensity_profile.json",
+      "size_bytes": 1372,
+      "sha256": "e96ae219deb34e1b02154460f870d1987c7cdd491da365d4aa65eb15fa4d00f7"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/ixi025_grace11_crosswalk.json",
+      "size_bytes": 4660,
+      "sha256": "7f57ac560d56c34aec9ca969893b5459ecf9e96fb447f6046edbc8c6d4e5eb29"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/ixi025_labels.json",
+      "size_bytes": 2540,
+      "sha256": "be3a88e0876093914662b151db27ce8b36de3fd1740dd8855e494f40a963e923"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/job.py",
+      "size_bytes": 6318,
+      "sha256": "e70ab80f5088750bd6d7ee96c2ab3a34401e85f0f6d3146e624f7707072b93de"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/lesion_review.py",
+      "size_bytes": 5101,
+      "sha256": "f1dc2d2881bfe193ff7c099a76861a6ff8ca5bc5aeb828a87efe16540ff48b43"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/lst_adapter.py",
+      "size_bytes": 7494,
+      "sha256": "529cd372b62cbd5c263cf883e2190b748a6f535913d31600f3eee3f60d612acd"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/lst_models_registry.json",
+      "size_bytes": 882,
+      "sha256": "db4b4fcfd5b9a3263fb43124a9bb36bc9e881279d9db3c548c6529e8749e3516"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/lst_source_registry.json",
+      "size_bytes": 1013,
+      "sha256": "c0c015fd1994fdbc3d31a129ccc8ee046e92e7574c4937c784e89f2c37e88dcf"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/lst_worker.py",
+      "size_bytes": 2011,
+      "sha256": "f8c9f2456ed7257141e91bc926c270eaa2d9b210e55b5143f3a4def8b1062fa1"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/models.py",
+      "size_bytes": 2967,
+      "sha256": "84ea3f2049c021ce4643f5d25d55c98692132b6c9c47a954a268329bb2a6afac"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/performance.py",
+      "size_bytes": 3109,
+      "sha256": "5b114cabde97e57b85473049a316a3712121650f2f131b989df73e8d63b2254b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/pipeline.py",
+      "size_bytes": 15560,
+      "sha256": "346fbb3502c4fcb2c8ab996338a8bbbf3fe1d5a2dc00cb365d561a71d8e3d5be"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/pipeline_models.py",
+      "size_bytes": 5844,
+      "sha256": "bf98de82c42182a4c815ce3e7e0a5fd9631ade6ce75f584c552466275908794d"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/pipeline_workflow.py",
+      "size_bytes": 4199,
+      "sha256": "73807bd8953fc78e462bd6fa6c1df2d86473a769454feac85addc78fd790d9a9"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/predict.py",
+      "size_bytes": 7850,
+      "sha256": "53fef8d3d6ab9aca10e70e1eee98545b1090d1174a520ca5deeb999ac5ea944b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/processing.py",
+      "size_bytes": 8735,
+      "sha256": "c7d0d40bef33059b701c6b85f0b12af48c29b507c438ff88ba812c0db9639d31"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/quality.py",
+      "size_bytes": 3000,
+      "sha256": "588a1a9f73af8c6a58051b9f0d4ac7622b050fdae4710316f61f51a98905fc5e"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/quantify.py",
+      "size_bytes": 7498,
+      "sha256": "d4e3576fbb16df5a759010dc42ca159137145cee884b006fee5a30cdd3e7d445"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/reference_native.py",
+      "size_bytes": 15600,
+      "sha256": "d1858b2c7a0358cc44c5af6d1669aafe18bbd1d53eb611075af7b261152458d5"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/region_metrics.py",
+      "size_bytes": 18833,
+      "sha256": "046fb2a6a86c2bc3929610dbf41b25064757a6992a8d94e7e4c8bf009f52c7fe"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/regional.py",
+      "size_bytes": 23704,
+      "sha256": "76b1bf915400ec2036f165b371a7693f407a5facc0f935e1e8370c560697dbb2"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/regions_backend.json",
+      "size_bytes": 7299,
+      "sha256": "3db36f9923c8081e48f4c3569723b03ea85b2959ce129703ad5c5ff49fd0ddb6"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/regions_backend.py",
+      "size_bytes": 7740,
+      "sha256": "1461fbe50c5dbd745937836aac12e83d5b994c935edf6b515a4792320694ff00"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/regions_labels.json",
+      "size_bytes": 29624,
+      "sha256": "ed834cd5d9a82abe83595c9acbb54f3cac2193c7f1114fe6cadded9c54610335"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/regions_worker.py",
+      "size_bytes": 4511,
+      "sha256": "f4a9d49b8f651e4e1c2b7d60ea5e157e0e8e1e2fecca4f08a9c9e5c87c2dd0d0"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/research.py",
+      "size_bytes": 38769,
+      "sha256": "cc4a0c50018410e35f77bd4cbf21daee931b6ad1ad7fcf2353cd2383ac191b23"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/research_cli.py",
+      "size_bytes": 5023,
+      "sha256": "5abcd31d543b8f685b6dbe10705e18874bcded28aaff1d8c4a8cb59f4ed50779"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/resources.py",
+      "size_bytes": 2846,
+      "sha256": "bac1cbd8e744c0de0b7e8bcdd0a4bf213b58a6817e3f94103909d776f3e186c1"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/review_integrity.py",
+      "size_bytes": 24590,
+      "sha256": "a5caf6e29f84a2d54b2ff5392e73ec5e8a6a9c48ee6d2b81a08dced06dcf86f7"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/review_support.py",
+      "size_bytes": 8378,
+      "sha256": "9a43405a6650e0e3bda327bf89ccfbce302bb5a26abf181e761f34badd68e0d2"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/scene.py",
+      "size_bytes": 2695,
+      "sha256": "d23cd60d15bb30a7cf3385fda60e383eb50dfdccc9574fbb8f40effbc205bfe9"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/scene_geometry.py",
+      "size_bytes": 3739,
+      "sha256": "6fdf3d1de97e33a00a6c943af0c78c787b4bbf5b1c58b4934eeafd6a1c20a492"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/scene_pipeline.py",
+      "size_bytes": 8329,
+      "sha256": "44c8886211b059371a656da5bdf91d8985d1b715d02e47bc35f25629d59e1809"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/slicer_pipeline.py",
+      "size_bytes": 19431,
+      "sha256": "b06e5e7c8cdb50b7ea00e707f3a9b3c8c022c1231e43e3325fd4ed76a5581729"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/slicer_regions.py",
+      "size_bytes": 37283,
+      "sha256": "5605169e6ab8d254a9b4521806430400f3d27230b0300190b4b102761c980bc4"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/slicer_viewer.py",
+      "size_bytes": 26489,
+      "sha256": "d7e4d944a8daccfbaee48403c846c2046986219b3abd9250402835d56d5251bf"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/spatial_cache.py",
+      "size_bytes": 4020,
+      "sha256": "593bbf8e0346dcdf8ebba030cd193b20822ac638ac00c1d83ec850bab3e82d15"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/spatial_review.py",
+      "size_bytes": 7982,
+      "sha256": "2510fc06f69237ddcdc56d0e8b85306b55253de5bbad915f0562544bc5316850"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/LICENSE",
+      "size_bytes": 1074,
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/auto_uniform.py",
+      "size_bytes": 108961,
+      "sha256": "5e95c4ccd4f4da6b55353f6ac8d966eb3dfb380e96097e62466ed879ad2a0517"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/auto_uniform_nifti.py",
+      "size_bytes": 10169,
+      "sha256": "14f4f7723daf9374a3a124a26bbf9dff238aa8584d46b416b34d18a8e1bb6174"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/batch_runner.py",
+      "size_bytes": 16273,
+      "sha256": "0900826e5c29677c32e13c307ef0c4cced19cdfffc58dabaa140cbaba4263e0b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/branch_roots.py",
+      "size_bytes": 14443,
+      "sha256": "c497806291aa9117e0da747315b759a7222e6efcae4837d3ea5ba130aeac319c"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/deep_recess_repair.py",
+      "size_bytes": 4376,
+      "sha256": "32d0c3f90e8fd5999d816004b381f3a91e81791eef240b0a0163f546cace0c33"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/mri_boundary_refinement.py",
+      "size_bytes": 5582,
+      "sha256": "6044a956136fcd9dd8f7dc3b40e81b7724ae15ff8578b14fed5eb7b7c961723b"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/nifti_geometry.py",
+      "size_bytes": 2392,
+      "sha256": "49d4ff37494dc06030b4a49a3ddfe3c7e66c075d482a32f033920ef5f318dfa8"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/propose_deep_recess_repair.py",
+      "size_bytes": 1861,
+      "sha256": "dc860a5de165cf7d91d90e2d5b35730ef50d2139c4a13ce844c6662521c2a3e8"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/quality_control.py",
+      "size_bytes": 4525,
+      "sha256": "034e59fd2b2436fbdc847e4fb9e23a97a1b2f6780b580383284ad02703eebc42"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/run_checks.py",
+      "size_bytes": 2314,
+      "sha256": "867fb1c6b952d50d6c91d64dabbdc94924136a4b60e7069177073fca847faf11"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/runtime_freeze.json",
+      "size_bytes": 1405,
+      "sha256": "1777dc53d6272daa6d1a5dcddcc83c095c37716c4209d89fd342b3b6c1d7ac1c"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/surface_branches.py",
+      "size_bytes": 15181,
+      "sha256": "1ed159c3119bf63f75c424267e9d14d55a0175cf8008a7914ce66ec3380231b5"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/vendor/uniform0100/uniform_validation.py",
+      "size_bytes": 6059,
+      "sha256": "a552db95d6aebfecc8165cc72065aa01dd395b6c09f583578163163e8b613482"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/viewer_format.py",
+      "size_bytes": 12163,
+      "sha256": "5367b4e7622db24a31f18948dfa9727213f946994b85b63841b40f5b64a62cae"
+    },
+    {
+      "path": "software/uniform_tissue_workbench/visual.py",
+      "size_bytes": 4356,
+      "sha256": "09e988c6a9af55f945f36710fad4aa44ee509fbeb61a12b6f290d5d490cb73d5"
+    }
+  ]
+}

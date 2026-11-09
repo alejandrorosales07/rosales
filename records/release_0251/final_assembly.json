@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "software_version": "0.25.1",
+  "native_jobs": 9,
+  "desktop_payload_sha256": "fffc3295ee525d9246a12307d13f808619e01ae5bbd28e479cbdff8d03a6506a",
+  "all_current_native_receipts_match": true,
+  "source_and_installed_tests_passed": 595,
+  "portable_tests_passed": 30,
+  "Windows_interactive_tested": false,
+  "OpenGL_rendering_tested": false,
+  "hosted_CI_executed": false,
+  "fresh_neural_inference_executed": false,
+  "publication_approved": false,
+  "messages_sent": false
+}

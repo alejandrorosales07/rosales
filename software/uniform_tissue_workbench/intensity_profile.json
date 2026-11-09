@@ -1,0 +1,58 @@
+{
+  "profile_id": "author-demo-central-ROI-v1",
+  "percentiles": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    75,
+    90,
+    95,
+    99
+  ],
+  "ROI_relative_bounds": [
+    [
+      0.3,
+      0.7
+    ],
+    [
+      0.2,
+      0.65
+    ],
+    [
+      0.5,
+      0.85
+    ]
+  ],
+  "source_commit": "8655f76ed15999b26a5eb8975187417ed9091d7b",
+  "reference_type": "Unlabelled intensity landmarks of the two author-distributed mri_022 normalized demonstration volumes; single reference case, not population calibration",
+  "no_tissue_labels_used": true,
+  "T1": [
+    0.151411771774292,
+    0.19411765038967133,
+    0.27176472544670105,
+    0.4658823609352112,
+    0.6211764216423035,
+    0.7764706015586853,
+    0.815294086933136,
+    0.830823540687561,
+    0.8541176319122314
+  ],
+  "T2": [
+    0.2639999985694885,
+    0.3261176645755768,
+    0.3455294072628021,
+    0.3843529522418976,
+    0.4736470580101013,
+    0.7027059197425842,
+    0.970588207244873,
+    0.9900000095367432,
+    0.9900000095367432
+  ],
+  "author_mask_procedure": "T1 > 0.02; fill enclosed 3D holes; largest 6-connected component; used only to select an unlabelled reference intensity ROI",
+  "source_files_sha256": {
+    "mri_022_t1.mat": "5b7f195705af32c830aadac420b4f28674416558506247c8c2c0afc532c3cf91",
+    "mri_022_t2.mat": "cee7376727a139a74435ed0647f05dd3ac876d2c81b5846b827f4ac04f98af33"
+  }
+}

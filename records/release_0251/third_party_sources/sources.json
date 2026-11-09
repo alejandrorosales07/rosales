@@ -1,0 +1,62 @@
+{
+  "checked_at_UTC": "2026-11-09T17:12:24.664307+00:00",
+  "sources": [
+    {
+      "key": "hd_bet_weights_record",
+      "url": "https://zenodo.org/api/records/2540695",
+      "file": "hd_bet_weights_record.json",
+      "sha256": "aabccab03ea14f0b307c1fb5ad1df6ba855a2e599511cc6c17e330601de90a8e",
+      "bytes": 6067
+    },
+    {
+      "key": "fastsurfer_weights_record",
+      "url": "https://zenodo.org/api/records/10390573",
+      "file": "fastsurfer_weights_record.json",
+      "sha256": "c96d6d29a6450cb692127189f8c6630c0ba5c9b78e19fc059a61dbbb1ff8f130",
+      "bytes": 6480
+    },
+    {
+      "key": "lst_models_release",
+      "url": "https://api.github.com/repos/CompImg/LST-AI/releases/tags/v2.0.0-data",
+      "file": "lst_models_release.json",
+      "sha256": "de7f7838353016d2ad8aaf3b062986659d12b051be5c048dd18bb75d68a193eb",
+      "bytes": 5412
+    },
+    {
+      "key": "forknet_pinned_tree",
+      "url": "https://api.github.com/repos/erashed/ForkNetPlus/git/trees/8655f76ed15999b26a5eb8975187417ed9091d7b?recursive=1",
+      "file": "forknet_pinned_tree.json",
+      "sha256": "004867e77f02e968d0206c1ddc26834141de7b2732e1289fbb570e8c787ad0c6",
+      "bytes": 5963
+    },
+    {
+      "key": "forknet_current_metadata",
+      "url": "https://api.github.com/repos/erashed/ForkNetPlus",
+      "file": "forknet_current_metadata.json",
+      "sha256": "175baefb5f46157c5b25988650ad6db4ef895cd4fe71619d27ee27d29bde28aa",
+      "bytes": 5056
+    },
+    {
+      "key": "lst_pinned_license",
+      "url": "https://raw.githubusercontent.com/CompImg/LST-AI/69e1ad0c57fd2b16e04cabae038a16749965e069/LICENSE",
+      "file": "lst_pinned_license.txt",
+      "sha256": "9e2b4bc3ab0b2b27b258d9fbdbe77869404a280b86ab2ae01284d86a3e20f903",
+      "bytes": 1072
+    },
+    {
+      "key": "hd_bet_adapter_metadata",
+      "url": "https://pypi.org/pypi/brainles-hd-bet/0.0.11/json",
+      "file": "hd_bet_adapter_metadata.json",
+      "sha256": "398381145039bf18e7fbca991c8f737d2926ae4d322544a4034acafb536e4440",
+      "bytes": 9660
+    },
+    {
+      "key": "grace_current_model_license",
+      "url": "https://raw.githubusercontent.com/lab-smile/GRACE/main/MODEL_LICENSE",
+      "file": "grace_current_model_license.txt",
+      "sha256": "e5bfed49fabe8f61f95d3bb177d1648b11f5466dde1b3cf969c3f629448350bf",
+      "bytes": 2387
+    }
+  ],
+  "neural_weights_downloaded": false
+}

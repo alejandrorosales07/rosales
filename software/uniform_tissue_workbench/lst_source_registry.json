@@ -1,0 +1,16 @@
+{
+  "commit": "69e1ad0c57fd2b16e04cabae038a16749965e069",
+  "files": {
+    "annotate.py": "37f215ce3e2fba6786e3d04f1f736b29e7e7388ff1e981c1773db5829f792dfb",
+    "fastsurfer.py": "8fa023ab3f571edafa7cb5bacf84d428c9ddc6c255e601fc9bc40f1e583df869",
+    "utils.py": "0d16a534051d465896f4f520d6615d6ceea84366f4c8cfa4dc4aaff69cd1c84a",
+    "stats.py": "34a14a8b7aea0a0ce4a05eabbfc0e77176052086203019d744da053aa18a0063",
+    "register.py": "9cac7afc40ebd80d9fd937438152f81e7d09d55910c7d16b907a338883bf060b",
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model.py": "b96f16257e5e56fdb09bfc25b6a3aaa20de811ca8a6e16c2d94f2ebc08909c9d",
+    "segment.py": "607095fed23be3d8fd6455098880437227bd23c861158bbcb74f0655eff7cdcd",
+    "weights.py": "6a35416d3765da9a4ef668f6e02840402ae4348f2783be3dba5bca458a397df7",
+    "strip.py": "d8009321ce8c2efdb4ebd0d7c3efb63e59be7ff622c34d946bf4c3c96a2298a2",
+    "lst": "e86f579f42a2cbca45ad5d59708d976e43478eb61e9e302fed867f42fbaf5495"
+  }
+}

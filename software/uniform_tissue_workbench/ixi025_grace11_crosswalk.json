@@ -1,0 +1,154 @@
+{
+  "profile_id": "itis-ixi025-to-grace11-development-v1",
+  "prediction_schema": "grace-11-v1",
+  "reference_schema": "itis-ixi025-15",
+  "prediction_background_id": 0,
+  "reference_background_id": 0,
+  "unknown_reference_display_id": 65535,
+  "reference_allowed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "prediction_allowed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "rows": [
+    {
+      "prediction_id": 1,
+      "name": "White_matter",
+      "reference_ids": [
+        7
+      ],
+      "status": "scope_mismatch",
+      "reason": "GRACE combines brainstem, spinal cord and optic nerves with WM; the reference label is Cerebrum_white_matter. Other reference structures are not converted into WM."
+    },
+    {
+      "prediction_id": 2,
+      "name": "Grey_matter",
+      "reference_ids": [
+        6
+      ],
+      "status": "scope_mismatch",
+      "reason": "The reference explicitly says Cerebrum_grey_matter; equivalence to whole-head GRACE GM is not established."
+    },
+    {
+      "prediction_id": 3,
+      "name": "Eyes",
+      "reference_ids": [
+        5
+      ],
+      "status": "name_correspondence",
+      "reason": "Same broad tissue name. Exact lens/sclera and boundary definitions still require review."
+    },
+    {
+      "prediction_id": 4,
+      "name": "Cerebrospinal_fluid",
+      "reference_ids": [
+        3
+      ],
+      "status": "name_correspondence",
+      "reason": "Same broad tissue name. GRACE reference CSF was derived as residual head volume, so exact boundaries are not guaranteed equivalent."
+    },
+    {
+      "prediction_id": 5,
+      "name": "Air",
+      "reference_ids": [
+        4
+      ],
+      "status": "scope_mismatch",
+      "reason": "ITIS labels internal air; exact equivalence to GRACE air is not established."
+    },
+    {
+      "prediction_id": 6,
+      "name": "Blood_vessels",
+      "reference_ids": [
+        14
+      ],
+      "status": "scope_mismatch",
+      "reason": "GRACE paper defines blood as major arteries visible on T1. Compare Artery only. Vein is not merged; anatomical extent may differ."
+    },
+    {
+      "prediction_id": 7,
+      "name": "Bone_cancellous",
+      "reference_ids": [
+        15
+      ],
+      "status": "name_correspondence",
+      "reason": "Same broad tissue name; reference boundary convention and MRI visibility remain limitations."
+    },
+    {
+      "prediction_id": 8,
+      "name": "Bone_cortical",
+      "reference_ids": [
+        2
+      ],
+      "status": "name_correspondence",
+      "reason": "Same broad tissue name; reference boundary convention and MRI visibility remain limitations."
+    },
+    {
+      "prediction_id": 9,
+      "name": "Skin",
+      "reference_ids": [
+        1
+      ],
+      "status": "name_correspondence",
+      "reason": "Same broad tissue name; surface extent and boundary convention remain limitations."
+    },
+    {
+      "prediction_id": 10,
+      "name": "Fat",
+      "reference_ids": [],
+      "status": "unavailable",
+      "reason": "No separately labelled fat in this reference. Other_tissues is not a fat reference."
+    },
+    {
+      "prediction_id": 11,
+      "name": "Muscle",
+      "reference_ids": [],
+      "status": "unavailable",
+      "reason": "Only Rectus_muscle is separately labelled; this is not a whole-head muscle reference."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.com/ITISFoundation/IXI025",
+      "role": "Reference label names, scanner-coordinate claim, source acknowledgement and CC BY-SA3.0"
+    },
+    {
+      "url": "https://doi.org/10.1162/imag_a_00090",
+      "role": "GRACE tissue definitions; methods section says brainstem, spinal cord, optic nerves are combined with WM and blood is major arteries visible on T1"
+    },
+    {
+      "url": "https://github.com/lab-smile/GRACE/blob/main/combine_Masks.m",
+      "role": "GRACE output class IDs"
+    }
+  ],
+  "interpretation": "Broad name correspondences and scope-mismatched diagnostics; none establish anatomical correctness. Do not average over all eleven tissues.",
+  "scoring_domain": "Full native MRI field of view for each binary class comparison. Unmapped reference IDs remain their original identities; they are not erased or masked from scoring. A candidate prediction there contributes to full-field disagreement.",
+  "display_mapping": "Only mapped reference IDs are given candidate GRACE IDs in an explicitly named correspondence copy. Unmapped reference foreground ->65535 Unknown, original reference background->0. Original reference is always preserved."
+}

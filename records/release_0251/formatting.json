@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "files_checked": 167,
+  "files_reformatted": [],
+  "all_Python_ASTs_unchanged_by_formatting": true,
+  "frozen_vendor_excluded": true
+}

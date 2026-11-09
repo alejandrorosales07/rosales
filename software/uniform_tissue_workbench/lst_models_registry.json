@@ -1,0 +1,13 @@
+{
+  "release": "v2.0.0-data",
+  "url": "https://github.com/CompImg/LST-AI/releases/download/v2.0.0-data/lst_data.zip",
+  "bundle_sha256": "9ded65c3d09725772321f14a2913616b263061001a37cfe45ba975e770b81dd1",
+  "files": {
+    "atlas/sub-mni152_space-mni_msmask.nii.gz": "2ad50b1433a040a4d5b58ac064f984211b466f83081fc5d344ff13eff56cdd0f",
+    "atlas/sub-mni152_space-mni_t1.nii.gz": "d4104bbda56ad46c898135c805b394856993aea239b942f3a705136cd2b4476b",
+    "atlas/sub-mni152_space-mni_t1bet.nii.gz": "4a390c2b325aad35a0b8a34c7419993f223e367411d80c581537a75d9d985657",
+    "model/UNet3D_MS_final_mdlA.pt": "54d8d2be48f8d6f94dab003835a110e55f23b2c8fd2a17d8d30c303a45d1f2b6",
+    "model/UNet3D_MS_final_mdlB.pt": "b0cd640160450ecc775b4b8e20a2e29d41996d4e27913897cc4545834db71a30",
+    "model/UNet3D_MS_final_mdlC.pt": "54b3c7978ca3949e25d12c9549e1c64fc7feca47d5a790d3cddc7ac0c1db10d4"
+  }
+}

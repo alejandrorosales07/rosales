@@ -1,0 +1,16 @@
+AUTO UNIFORM 0.25.0 — ACCEPTANCE-TEST CANDIDATE
+
+1. Close older Slicer windows and keep this extracted folder together.
+2. Double-click Launch_Auto_Uniform.cmd to start on Windows.
+3. In Setup choose your goal and use the large preparation button.
+4. For an existing participant choose Open saved result on Start.
+5. For a fresh analysis choose Analyze T1 + T2 scans in Setup, prepare/check
+   the tools, then choose Analyze scans on Start. Add matching FLAIR for WMH.
+
+Read QUICK_START.md for complete instructions and USER_ACCEPTANCE.md for the
+full Windows test. These text files can be opened in Notepad or a Markdown
+viewer. No inference is needed just to open a saved participant result.
+
+This candidate fixes the 0.24.5 worker regression. Publication still needs the
+Windows acceptance test and review of upstream model permissions; see
+PUBLICATION.md. Predictions require anatomical review.

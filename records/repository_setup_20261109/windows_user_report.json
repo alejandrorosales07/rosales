@@ -1,0 +1,23 @@
+{
+  "product_name": "Rosales",
+  "candidate_version": "0.25.1",
+  "source_chat": "Publishing Your Research Paper",
+  "recorded_on": "2026-11-09",
+  "evidence_type": "user_report_recovered_from_prior_conversation",
+  "independently_observed_here": false,
+  "candidate_payload_hash_confirmed_by_user": false,
+  "reported_successful": {
+    "fresh_processing": "2026-11-09T22:05:43Z",
+    "interactive_3D_surface_viewing_and_rotation": "2026-11-09T22:19:37Z",
+    "saved_project_reopening": "2026-11-09T22:19:37Z"
+  },
+  "not_confirmed_in_recovered_user_messages": [
+    "stop_and_resume",
+    "switching_participants",
+    "native_Windows_locking",
+    "diagnostic_redaction"
+  ],
+  "system_details_provided": false,
+  "timings_provided": false,
+  "notes": "Processing, interactive 3D and reopening were reported successful. This is a user report, not a separately observed or instrumented OpenGL/Windows test. Full USER_ACCEPTANCE.md sign-off is not established."
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "2.model",
+    "checksum": "md5:a40c7a7d3b29340bc5c3cfd93e07a1a6",
+    "size": 65443755,
+    "url": "https://zenodo.org/api/records/2540695/files/2.model/content",
+    "sha256": "558ede4acb35537585219ece9c6b4b627dd3c019c6865daed0dfc80781dd94e9"
+  },
+  {
+    "filename": "3.model",
+    "checksum": "md5:763624cd7d503a6e30e9a96b9064cb01",
+    "size": 65443847,
+    "url": "https://zenodo.org/api/records/2540695/files/3.model/content",
+    "sha256": "57bf67a58c9e925b13d5b9ae6d6bb648deaf759f6d0af2ccad67651d7a2a93db"
+  },
+  {
+    "filename": "0.model",
+    "checksum": "md5:46ed703cae7611c4f3a60d7b9d8fd666",
+    "size": 65443735,
+    "url": "https://zenodo.org/api/records/2540695/files/0.model/content",
+    "sha256": "6f75233753c4750672815e2b7a86db754995ae44b8f1cd77bccfc37becd2d83c"
+  },
+  {
+    "filename": "4.model",
+    "checksum": "md5:d6d0035445f3d6a9891641d467f62f24",
+    "size": 65443955,
+    "url": "https://zenodo.org/api/records/2540695/files/4.model/content",
+    "sha256": "567689e4dff87debe357b30e4414c412485207657d1e99c33bf0bf587d28bf32"
+  },
+  {
+    "filename": "1.model",
+    "checksum": "md5:65454e0059719f4b49fc5d6160b481de",
+    "size": 65443803,
+    "url": "https://zenodo.org/api/records/2540695/files/1.model/content",
+    "sha256": "5fcd430c271bb5e13ea8d44f3d303b2dfafa4d0845c1aec6c5a7375f6d727189"
+  }
+]

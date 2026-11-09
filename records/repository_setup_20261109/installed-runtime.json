@@ -1,0 +1,430 @@
+{
+  "software_version": "0.25.1",
+  "installed_package": "/workspace/scratch/163e20b19bd1/.venv-ci/lib/python3.12/site-packages/uniform_tissue_workbench",
+  "source_package": "/workspace/scratch/163e20b19bd1/rosales/software/uniform_tissue_workbench",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "pytest": "9.0.2",
+  "exit_code": 0,
+  "tests": {
+    "passed": 592,
+    "failed": 0,
+    "skipped": 3,
+    "error": 0,
+    "warnings": 3
+  },
+  "seconds": 39.40597179899987,
+  "all_loaded_workbench_modules_from_installed_wheel": true,
+  "loaded_workbench_modules": 60,
+  "source_resources_match_installed": true,
+  "resource_count": 102,
+  "resources": [
+    {
+      "path": "lst_models_registry.json",
+      "sha256": "db4b4fcfd5b9a3263fb43124a9bb36bc9e881279d9db3c548c6529e8749e3516"
+    },
+    {
+      "path": "generate_uniform_worker.py",
+      "sha256": "7e11ea5aa077f851158d7bfea9aa2ca7ccdeca7f81316333e05cd7f120e52e83"
+    },
+    {
+      "path": "AUTO_UNIFORM_LICENSE.txt",
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "all_label_evidence.py",
+      "sha256": "3eabe7bdb857058fef0f90a6ef785b3cefde6f85b389aa1bb7d82ce7562631ef"
+    },
+    {
+      "path": "scene_geometry.py",
+      "sha256": "6fdf3d1de97e33a00a6c943af0c78c787b4bbf5b1c58b4934eeafd6a1c20a492"
+    },
+    {
+      "path": "visual.py",
+      "sha256": "09e988c6a9af55f945f36710fad4aa44ee509fbeb61a12b6f290d5d490cb73d5"
+    },
+    {
+      "path": "desktop_api.py",
+      "sha256": "93631b404cec37f0427409a20c8ab9fc20500b5b5e1c460ac7f69bfa5c0e08b6"
+    },
+    {
+      "path": "fem_import.py",
+      "sha256": "09cb911d15455bc6c134e3ef891aa6abb17f4c3c4783250674fe7f13045d671b"
+    },
+    {
+      "path": "viewer_format.py",
+      "sha256": "5367b4e7622db24a31f18948dfa9727213f946994b85b63841b40f5b64a62cae"
+    },
+    {
+      "path": "reference_native.py",
+      "sha256": "d1858b2c7a0358cc44c5af6d1669aafe18bbd1d53eb611075af7b261152458d5"
+    },
+    {
+      "path": "intensity_profile.json",
+      "sha256": "e96ae219deb34e1b02154460f870d1987c7cdd491da365d4aa65eb15fa4d00f7"
+    },
+    {
+      "path": "fem_materials.json",
+      "sha256": "56aca3a0f43ae797d2a45d1e6ba4cf639eec510a356599f2ee9be9046a62af8a"
+    },
+    {
+      "path": "pipeline_workflow.py",
+      "sha256": "73807bd8953fc78e462bd6fa6c1df2d86473a769454feac85addc78fd790d9a9"
+    },
+    {
+      "path": "fem_benchmark.py",
+      "sha256": "35704390358908d0b9f6f03f95d650f16cd8664b614c9fb8dbd0d4e2f4b3aaef"
+    },
+    {
+      "path": "anatomy.py",
+      "sha256": "f5518c6e931789ff9126067013850a3bc62eb29c1c25d5881b87a01880db7363"
+    },
+    {
+      "path": "fem_backend.py",
+      "sha256": "e056cc86c156e0fc3956be9615d1021c27e9d208767b71f0d916fb91eda28da5"
+    },
+    {
+      "path": "pipeline_models.py",
+      "sha256": "bf98de82c42182a4c815ce3e7e0a5fd9631ade6ce75f584c552466275908794d"
+    },
+    {
+      "path": "spatial_review.py",
+      "sha256": "2510fc06f69237ddcdc56d0e8b85306b55253de5bbad915f0562544bc5316850"
+    },
+    {
+      "path": "slicer_viewer.py",
+      "sha256": "d7e4d944a8daccfbaee48403c846c2046986219b3abd9250402835d56d5251bf"
+    },
+    {
+      "path": "ixi025_labels.json",
+      "sha256": "be3a88e0876093914662b151db27ce8b36de3fd1740dd8855e494f40a963e923"
+    },
+    {
+      "path": "slicer_pipeline.py",
+      "sha256": "b06e5e7c8cdb50b7ea00e707f3a9b3c8c022c1231e43e3325fd4ed76a5581729"
+    },
+    {
+      "path": "lesion_review.py",
+      "sha256": "f1dc2d2881bfe193ff7c099a76861a6ff8ca5bc5aeb828a87efe16540ff48b43"
+    },
+    {
+      "path": "slicer_regions.py",
+      "sha256": "5605169e6ab8d254a9b4521806430400f3d27230b0300190b4b102761c980bc4"
+    },
+    {
+      "path": "lst_source_registry.json",
+      "sha256": "c0c015fd1994fdbc3d31a129ccc8ee046e92e7574c4937c784e89f2c37e88dcf"
+    },
+    {
+      "path": "cli.py",
+      "sha256": "03e705932993c2b570689cc736de8ea5deeac12a425254c93e88aa22e2b7684c"
+    },
+    {
+      "path": "region_metrics.py",
+      "sha256": "046fb2a6a86c2bc3929610dbf41b25064757a6992a8d94e7e4c8bf009f52c7fe"
+    },
+    {
+      "path": "forknet_registry.json",
+      "sha256": "6fc757cd6606fe5532d763b10c863afea7ff9cb9e8214a1f55f8883010105c18"
+    },
+    {
+      "path": "grace11_labels.json",
+      "sha256": "8a7ce18b785e5cb71ba0d22b7296fce4bef9c390f2d94d7ab1bbf081fc213fc2"
+    },
+    {
+      "path": "review_support.py",
+      "sha256": "9a43405a6650e0e3bda327bf89ccfbce302bb5a26abf181e761f34badd68e0d2"
+    },
+    {
+      "path": "ixi025_grace11_crosswalk.json",
+      "sha256": "7f57ac560d56c34aec9ca969893b5459ecf9e96fb447f6046edbc8c6d4e5eb29"
+    },
+    {
+      "path": "performance.py",
+      "sha256": "5b114cabde97e57b85473049a316a3712121650f2f131b989df73e8d63b2254b"
+    },
+    {
+      "path": "fem_mesh.py",
+      "sha256": "7502ce5ae00563410cf1e2c1b8f8244f9192cc9c9d4832b0865abfbe9df008e9"
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "6728002245fa35b8da83573359d41afb23fe18cd66044ffdb2cdb55e1fff2457"
+    },
+    {
+      "path": "anatomy_workflow.py",
+      "sha256": "9ec772ad5bd1d109e49492b14a6ca054e940208275355d8e82cadd0f1bb31a1b"
+    },
+    {
+      "path": "fem_portable.py",
+      "sha256": "3d982f78ba0aa21c60cb1fa54c1142368aeb18b109d8a0ecdd473fdabf5990ea"
+    },
+    {
+      "path": "core.py",
+      "sha256": "1d3ccfdf146c9a68c19cd006414b58591407e6a11974c37d151175459ceea1ed"
+    },
+    {
+      "path": "regions_labels.json",
+      "sha256": "ed834cd5d9a82abe83595c9acbb54f3cac2193c7f1114fe6cadded9c54610335"
+    },
+    {
+      "path": "quality.py",
+      "sha256": "588a1a9f73af8c6a58051b9f0d4ac7622b050fdae4710316f61f51a98905fc5e"
+    },
+    {
+      "path": "harmonize.py",
+      "sha256": "e9860dcca15dfdbe1e8d4b2efe2c1b9b519fe3bd309d7363c2a757b4b5b6f7ea"
+    },
+    {
+      "path": "lst_adapter.py",
+      "sha256": "529cd372b62cbd5c263cf883e2190b748a6f535913d31600f3eee3f60d612acd"
+    },
+    {
+      "path": "regions_backend.json",
+      "sha256": "3db36f9923c8081e48f4c3569723b03ea85b2959ce129703ad5c5ff49fd0ddb6"
+    },
+    {
+      "path": "grace_research.py",
+      "sha256": "16732e79f41b9e9ec75c1247c8761644d370868eefc2446aea917b6c2d027de5"
+    },
+    {
+      "path": "scene_pipeline.py",
+      "sha256": "44c8886211b059371a656da5bdf91d8985d1b715d02e47bc35f25629d59e1809"
+    },
+    {
+      "path": "GRACE_MODEL_LICENSE.txt",
+      "sha256": "e5bfed49fabe8f61f95d3bb177d1648b11f5466dde1b3cf969c3f629448350bf"
+    },
+    {
+      "path": "_version.py",
+      "sha256": "6086583f0d6d96294373c691c66499bc8ee1950c234de7c3b3522e6528c8e4db"
+    },
+    {
+      "path": "fem_materials.py",
+      "sha256": "9e4ac857a3d38289f5376aa527cf215be4deb12722296799b483e357e7c3938a"
+    },
+    {
+      "path": "scene.py",
+      "sha256": "d23cd60d15bb30a7cf3385fda60e383eb50dfdccc9574fbb8f40effbc205bfe9"
+    },
+    {
+      "path": "spatial_cache.py",
+      "sha256": "593bbf8e0346dcdf8ebba030cd193b20822ac638ac00c1d83ec850bab3e82d15"
+    },
+    {
+      "path": "forknet_graph.py",
+      "sha256": "6ef0a64a6905f421d89546c1da2eb293b3f0f5388cb851e727e55f73df7cb2ca"
+    },
+    {
+      "path": "pipeline.py",
+      "sha256": "346fbb3502c4fcb2c8ab996338a8bbbf3fe1d5a2dc00cb365d561a71d8e3d5be"
+    },
+    {
+      "path": "evaluation.py",
+      "sha256": "4f48fd7d29a22352e88312d300064b115be38a7d7e3376921b532668203309bc"
+    },
+    {
+      "path": "evaluation_slicer.py",
+      "sha256": "9ebca14c320a5fbbf8c65e2195f2bcb5672a49b5130d606977942254eac53710"
+    },
+    {
+      "path": "forknet_scores.py",
+      "sha256": "afe21a3f7ab194654e3d713e12699dcaa1f0c972333122533916cdc57b627338"
+    },
+    {
+      "path": "resources.py",
+      "sha256": "bac1cbd8e744c0de0b7e8bcdd0a4bf213b58a6817e3f94103909d776f3e186c1"
+    },
+    {
+      "path": "desktop_workflow.py",
+      "sha256": "4560db5960b1ea3c6577c66e94bbc4885d9a78e545296431c294bed7088389a9"
+    },
+    {
+      "path": "export.py",
+      "sha256": "a66545d29dedf14a393b2b8430681e4ab99b6f838ed18edc8146192641d6c059"
+    },
+    {
+      "path": "models.py",
+      "sha256": "84ea3f2049c021ce4643f5d25d55c98692132b6c9c47a954a268329bb2a6afac"
+    },
+    {
+      "path": "all_label_workflow.py",
+      "sha256": "d82f5d82d2415fae6775d75d82ff635939cf4c30db6ae628720654f98e73408c"
+    },
+    {
+      "path": "__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "hd_bet_registry.json",
+      "sha256": "4e740f2d3fc377da989c8c772d7c1ca7cb4528256f74d0d9adab94507cab8e07"
+    },
+    {
+      "path": "regions_worker.py",
+      "sha256": "f4a9d49b8f651e4e1c2b7d60ea5e157e0e8e1e2fecca4f08a9c9e5c87c2dd0d0"
+    },
+    {
+      "path": "grid.py",
+      "sha256": "4ec6a96a8cbc2820129879b1a52044546b80f7ed7ec30d61f33c3054d939281a"
+    },
+    {
+      "path": "desktop_experience.py",
+      "sha256": "733084c48af15549f602aee3ef76021c01b0bc8a9e2abc45360df3b7a29b8241"
+    },
+    {
+      "path": "processing.py",
+      "sha256": "c7d0d40bef33059b701c6b85f0b12af48c29b507c438ff88ba812c0db9639d31"
+    },
+    {
+      "path": "fem_backend.json",
+      "sha256": "a9d76c8a87baf8f5fe8fe8bbfd64445663841c8bae552bce5218f7772728e7d5"
+    },
+    {
+      "path": "lst_worker.py",
+      "sha256": "f8c9f2456ed7257141e91bc926c270eaa2d9b210e55b5143f3a4def8b1062fa1"
+    },
+    {
+      "path": "predict.py",
+      "sha256": "53fef8d3d6ab9aca10e70e1eee98545b1090d1174a520ca5deeb999ac5ea944b"
+    },
+    {
+      "path": "grace_desktop.py",
+      "sha256": "c72890b6648f132c00de403324a04f1503bb622637d04631a6af7bcb53e0a5e3"
+    },
+    {
+      "path": "fem_exports.py",
+      "sha256": "7bb001f13e841e046961c46d0af6b952bd4aba0c5613c749556c184b04758c36"
+    },
+    {
+      "path": "all_labels.py",
+      "sha256": "da38c0d07e2768a85aa7bc20268baef6cff2a68fab85ada78fe64a97faadfc7b"
+    },
+    {
+      "path": "regions_backend.py",
+      "sha256": "1461fbe50c5dbd745937836aac12e83d5b994c935edf6b515a4792320694ff00"
+    },
+    {
+      "path": "fem_solver.py",
+      "sha256": "4222dcb197a18c36b75df3cb9b9e5c21cd5d0217806b6230c791a12a2fed5cc1"
+    },
+    {
+      "path": "research.py",
+      "sha256": "cc4a0c50018410e35f77bd4cbf21daee931b6ad1ad7fcf2353cd2383ac191b23"
+    },
+    {
+      "path": "anatomy_review.py",
+      "sha256": "210eda29424e2f42ae469777b026c4199f8017182b30ee8eaf3a47ca181ca9d6"
+    },
+    {
+      "path": "fem_workflow.py",
+      "sha256": "ff4e450b9f6a3b970caf6e2307cddd0b64cfa5121e50d2251abd7439cb26647a"
+    },
+    {
+      "path": "inference.py",
+      "sha256": "6076b797ce472b8d94004b196196c07be30bd43694329dfa5950c72b916000f5"
+    },
+    {
+      "path": "research_cli.py",
+      "sha256": "5abcd31d543b8f685b6dbe10705e18874bcded28aaff1d8c4a8cb59f4ed50779"
+    },
+    {
+      "path": "review_integrity.py",
+      "sha256": "a5caf6e29f84a2d54b2ff5392e73ec5e8a6a9c48ee6d2b81a08dced06dcf86f7"
+    },
+    {
+      "path": "fem_visual.py",
+      "sha256": "5bb0874fb55988650936e38c6bafdab106077a8e98bc0f8093025496bb5ecf79"
+    },
+    {
+      "path": "FASTSURFER_LICENSE.txt",
+      "sha256": "cc4d4de0920b0d3912203b5d9aa76728ac4a11087f55da9ea00576db7d1e34e2"
+    },
+    {
+      "path": "build.py",
+      "sha256": "b084cf562ae595e4f9aa869c4d37802a26f53250b90a4fe6153341cd2bd8f800"
+    },
+    {
+      "path": "evaluation_visual.py",
+      "sha256": "44c38331ed06e6f2839f0ef00cbe1bf8a326565e7aaf4a65621426881b31a1ca"
+    },
+    {
+      "path": "quantify.py",
+      "sha256": "d4e3576fbb16df5a759010dc42ca159137145cee884b006fee5a30cdd3e7d445"
+    },
+    {
+      "path": "forknet.py",
+      "sha256": "eac16485ce9b8dbac5b631a50ef7b5a327136d117e2afe510fd99a4cabfc47ce"
+    },
+    {
+      "path": "forknet15_labels.json",
+      "sha256": "60c6014949642c232629b921f70f1d7ce7d212ca3dcc1d58442bca795d3c9ed0"
+    },
+    {
+      "path": "job.py",
+      "sha256": "e70ab80f5088750bd6d7ee96c2ab3a34401e85f0f6d3146e624f7707072b93de"
+    },
+    {
+      "path": "regional.py",
+      "sha256": "76b1bf915400ec2036f165b371a7693f407a5facc0f935e1e8370c560697dbb2"
+    },
+    {
+      "path": "fem_domain.py",
+      "sha256": "c70edcbaebe16781e21798adc72a74ea69ee56784ddd0e6b15ca4d22e50337b4"
+    },
+    {
+      "path": "vendor/uniform0100/propose_deep_recess_repair.py",
+      "sha256": "dc860a5de165cf7d91d90e2d5b35730ef50d2139c4a13ce844c6662521c2a3e8"
+    },
+    {
+      "path": "vendor/uniform0100/auto_uniform_nifti.py",
+      "sha256": "14f4f7723daf9374a3a124a26bbf9dff238aa8584d46b416b34d18a8e1bb6174"
+    },
+    {
+      "path": "vendor/uniform0100/runtime_freeze.json",
+      "sha256": "1777dc53d6272daa6d1a5dcddcc83c095c37716c4209d89fd342b3b6c1d7ac1c"
+    },
+    {
+      "path": "vendor/uniform0100/run_checks.py",
+      "sha256": "867fb1c6b952d50d6c91d64dabbdc94924136a4b60e7069177073fca847faf11"
+    },
+    {
+      "path": "vendor/uniform0100/deep_recess_repair.py",
+      "sha256": "32d0c3f90e8fd5999d816004b381f3a91e81791eef240b0a0163f546cace0c33"
+    },
+    {
+      "path": "vendor/uniform0100/LICENSE",
+      "sha256": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50"
+    },
+    {
+      "path": "vendor/uniform0100/surface_branches.py",
+      "sha256": "1ed159c3119bf63f75c424267e9d14d55a0175cf8008a7914ce66ec3380231b5"
+    },
+    {
+      "path": "vendor/uniform0100/batch_runner.py",
+      "sha256": "0900826e5c29677c32e13c307ef0c4cced19cdfffc58dabaa140cbaba4263e0b"
+    },
+    {
+      "path": "vendor/uniform0100/branch_roots.py",
+      "sha256": "c497806291aa9117e0da747315b759a7222e6efcae4837d3ea5ba130aeac319c"
+    },
+    {
+      "path": "vendor/uniform0100/nifti_geometry.py",
+      "sha256": "49d4ff37494dc06030b4a49a3ddfe3c7e66c075d482a32f033920ef5f318dfa8"
+    },
+    {
+      "path": "vendor/uniform0100/quality_control.py",
+      "sha256": "034e59fd2b2436fbdc847e4fb9e23a97a1b2f6780b580383284ad02703eebc42"
+    },
+    {
+      "path": "vendor/uniform0100/mri_boundary_refinement.py",
+      "sha256": "6044a956136fcd9dd8f7dc3b40e81b7724ae15ff8578b14fed5eb7b7c961723b"
+    },
+    {
+      "path": "vendor/uniform0100/uniform_validation.py",
+      "sha256": "a552db95d6aebfecc8165cc72065aa01dd395b6c09f583578163163e8b613482"
+    },
+    {
+      "path": "vendor/uniform0100/auto_uniform.py",
+      "sha256": "5e95c4ccd4f4da6b55353f6ac8d966eb3dfb380e96097e62466ed879ad2a0517"
+    }
+  ]
+}

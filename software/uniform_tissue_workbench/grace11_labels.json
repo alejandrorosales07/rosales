@@ -1,0 +1,141 @@
+{
+  "schema_id": "grace-11-v1",
+  "reference_source": "https://github.com/lab-smile/GRACE",
+  "labels": [
+    {
+      "id": 1,
+      "name": "White_matter",
+      "rgba": [
+        0.95,
+        0.95,
+        0.95,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Grey_matter",
+      "rgba": [
+        0.55,
+        0.55,
+        0.55,
+        1
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Eyes",
+      "rgba": [
+        0.2,
+        0.8,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Cerebrospinal_fluid",
+      "rgba": [
+        0.25,
+        0.3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Air",
+      "rgba": [
+        0.05,
+        0.9,
+        0.9,
+        1
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Blood_vessels",
+      "rgba": [
+        0.85,
+        0.1,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Bone_cancellous",
+      "rgba": [
+        0.9,
+        0.7,
+        0.2,
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Bone_cortical",
+      "rgba": [
+        1,
+        0.9,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Skin",
+      "rgba": [
+        0.9,
+        0.55,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Fat",
+      "rgba": [
+        1,
+        0.9,
+        0.15,
+        1
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Muscle",
+      "rgba": [
+        0.6,
+        0.3,
+        0.5,
+        1
+      ]
+    }
+  ],
+  "groups": {
+    "Brain and fluid": [
+      1,
+      2,
+      4
+    ],
+    "Skull": [
+      7,
+      8
+    ],
+    "Eyes": [
+      3
+    ],
+    "Outer tissues": [
+      9,
+      10,
+      11
+    ],
+    "Air and vessels": [
+      5,
+      6
+    ]
+  },
+  "source_mapping": "Upstream combine_Masks.m: wm,gm,eyes,csf,air,blood,cancellous,cortical,skin,fat,muscle ->1..11",
+  "ontology_note": "Distinct from ITIS15-class ontology; no direct substitution"
+}

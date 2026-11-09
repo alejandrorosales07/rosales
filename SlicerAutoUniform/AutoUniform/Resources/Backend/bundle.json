@@ -1,0 +1,19 @@
+{
+  "format": "auto-uniform-desktop-bundle-v1",
+  "software_version": "0.25.1",
+  "wheel": "auto_uniform_tissue_workbench-0.25.1-py3-none-any.whl",
+  "files": {
+    "auto_uniform_tissue_workbench-0.25.1-py3-none-any.whl": "f6317463de7eeef381dd8b7a9d17d85b2752d0cc1fdba83e94cf2953d9105a28",
+    "install_review.py": "4d47bebd99861c2afe163d02ea1412081ef5f3851f92b3f0bbc7ad7e2c26f3fb",
+    "desktop_bootstrap.py": "fae9f4313c5d8c8d2f41831ed28485d3f94fc1bf20225c55625696cf56412797",
+    "install_pipeline.py": "0168edc60113d333e6be5bdfff076f5fb07bc835351346ec4a1d7b21d9dfae00",
+    "LICENSE": "226a16533452749a1a5e95d81b1a08d7ee477ce3e4f5619cea852dca78febe50",
+    "install_grace.py": "d3da05989ad5ff7e4e43966f339d3eea2956695ceac64958063080c94949d7fd",
+    "desktop_workflow.py": "4560db5960b1ea3c6577c66e94bbc4885d9a78e545296431c294bed7088389a9",
+    "requirements_regions.lock": "6a18b5acac71e9645477bf159f5b52d4b3e4c7d29862f2f3db0524e0f1614ac8",
+    "make_field_provenance.py": "52a37ce83e504ef9b67a0ea17d973e2f98d10fef3342e172c70696a0f6ebff26",
+    "requirements_runtime.lock": "ac2f92288b669f1f4d77d572a6105244bcb961335128e88109394fb8bdb57984",
+    "MODELS_AND_DATA.md": "5ebf2c64eb79257a5ec2954f3902a2787e197e0942c928da082c1c6fa3f11f38",
+    "install_regions.py": "24b6478df5d8923084195d26e09fba67f3845bc93fce7591d6591082b9f1091b"
+  }
+}

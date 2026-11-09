@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "Slicer_version": "5.12.4",
+  "Qt_version": "5.15.2",
+  "actual_Qt_module_widget_created": true,
+  "exact_native_MRI_and_categorical_arrays": true,
+  "tissue_rows": 14,
+  "modalities": [
+    "T1",
+    "T2"
+  ],
+  "label_versions": [
+    "tissues",
+    "original"
+  ],
+  "zero_smoothing_surface_conversion_preserved_binary_labels": true,
+  "private_worker_start_cancel_restart_passed": true,
+  "participant_source_files_unchanged": true,
+  "OpenGL_view_rendering_tested": false,
+  "Windows_interactive_tested": false,
+  "installed_review_worker_to_automatic_display_tested": true,
+  "project_verification_controls_notes_and_reopening_tested": true,
+  "fresh_neural_inference_executed": false,
+  "anatomical_accuracy_established": false,
+  "exit_code": 0,
+  "software_version": "0.25.1",
+  "desktop_payload_sha256": "fffc3295ee525d9246a12307d13f808619e01ae5bbd28e479cbdff8d03a6506a",
+  "seconds": 18.96863088100008,
+  "host_platform": "linux"
+}
