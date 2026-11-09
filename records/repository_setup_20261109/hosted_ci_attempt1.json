@@ -1,0 +1,38 @@
+{
+  "checked_commit": "ed204fedf0c5f810945fbfb64fb9ec141e1561c3",
+  "run_url": "https://github.com/alejandrorosales07/rosales/actions/runs/42717723849",
+  "attempt": 1,
+  "results": {
+    "portable_ubuntu": "success",
+    "backend": "success",
+    "portable_windows": "failure",
+    "native_slicer": "failure"
+  },
+  "failures": {
+    "portable_windows": "Git default CRLF checkout changed the bundled LICENSE; production integrity checks correctly refused the modified bytes.",
+    "native_slicer": "Pinned Slicer executable could not start: libxcb-icccm.so.4 was absent on the clean Ubuntu runner."
+  },
+  "fixes_prepared": [
+    "Default text checkout to LF while retaining explicit CRLF for Windows command/PowerShell scripts.",
+    "Install documented Ubuntu 24.04 Slicer runtime prerequisites and explicit Qt/XCB libraries.",
+    "Print native failure logs in the job output."
+  ],
+  "application_or_numerical_source_changed": false,
+  "checkout_reproduction": {
+    "status": "passed",
+    "simulation": "Git core.autocrlf=true, core.eol=crlf and actual checkout-index",
+    "results": {
+      "imported": {
+        "changed_bundle_files": [
+          "LICENSE"
+        ],
+        "checked_files": 12
+      },
+      "fixed": {
+        "changed_bundle_files": [],
+        "checked_files": 12
+      }
+    }
+  },
+  "upstream_dependency_reference": "https://slicer.readthedocs.io/en/latest/user_guide/getting_started.html#ubuntu-24-04-noble-numbat"
+}
