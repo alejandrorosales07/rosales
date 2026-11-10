@@ -12,12 +12,21 @@
     "saved_project_reopening": "2026-11-09T22:19:37Z"
   },
   "not_confirmed_in_recovered_user_messages": [
-    "stop_and_resume",
-    "switching_participants",
     "native_Windows_locking",
     "diagnostic_redaction"
   ],
   "system_details_provided": false,
   "timings_provided": false,
-  "notes": "Processing, interactive 3D and reopening were reported successful. This is a user report, not a separately observed or instrumented OpenGL/Windows test. Full USER_ACCEPTANCE.md sign-off is not established."
+  "notes": "Processing, interactive 3D and reopening were reported successful. A later 'it worked' response followed the combined Stop/resume and participant-switching instructions. These are user reports; no separate per-step observations, system details or matching payload receipt were supplied. Full USER_ACCEPTANCE.md sign-off is not established.",
+  "combined_prompt_followup": {
+    "reported_at_UTC": "2026-11-09T22:24:00Z",
+    "instructions": [
+      "Stop and wait for cancellation",
+      "Resume the saved run",
+      "Switch participants"
+    ],
+    "user_response": "it worked",
+    "interpretation": "User reported success in response to the combined instructions; separate per-step observations were not supplied.",
+    "independently_observed": false
+  }
 }
